@@ -18,8 +18,8 @@ export function SearchBar() {
       action="/jobs"
       method="get"
       role="search"
-      aria-label="Search PhD Scholarship jobs"
-      className="grid gap-2 rounded-xl bg-card p-2 shadow-2xl shadow-black/20 md:grid-cols-[1.4fr_0.8fr_1fr_1fr_auto] md:gap-0 md:divide-x"
+      aria-label="Search academic jobs"
+      className="grid gap-2 rounded-xl bg-card p-2 shadow-2xl shadow-black/20 md:grid-cols-[1.2fr_1.05fr_1fr_1fr_auto] md:gap-0 md:divide-x"
     >
       <div className="relative">
         <label htmlFor="search-q" className="sr-only">
@@ -37,11 +37,13 @@ export function SearchBar() {
 
       <div className="relative">
         <label htmlFor="search-sector" className="sr-only">
-          Job type
+          Role type
         </label>
         <Briefcase className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
-        <select id="search-sector" name="sector" defaultValue="academic" className={fieldClass}>
-          <option value="academic">Academic</option>
+        <select id="search-sector" name="sector" defaultValue="all" className={fieldClass}>
+          <option value="all">All roles</option>
+          <option value="position">Academic Position — Lecturer / Professor</option>
+          <option value="phd">PhD Scholarship — For PhD students</option>
         </select>
       </div>
 

@@ -12,7 +12,7 @@ export function SavedRolesPill() {
     <Link
       href="/saved"
       title="Jobs you saved on this device"
-      className="hidden h-9 items-center gap-1.5 rounded-full border bg-card px-3 text-sm font-medium whitespace-nowrap text-muted-foreground transition-colors hover:bg-muted hover:text-foreground sm:inline-flex"
+      className="hidden h-9 items-center gap-1.5 rounded-full border bg-card px-2 text-sm font-medium whitespace-nowrap text-muted-foreground transition-colors hover:bg-muted hover:text-foreground sm:inline-flex"
     >
       <Bookmark className="size-4" aria-hidden="true" />
       Saved roles

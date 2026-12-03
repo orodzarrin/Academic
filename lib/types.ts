@@ -1,4 +1,4 @@
-import type { EmploymentType, Sector, StateCode, WorkArrangement } from './taxonomy'
+import type { EmploymentType, RoleType, Sector, StateCode, WorkArrangement } from './taxonomy'
 
 /**
  * Where a listing came from. `direct` (employer submissions), `careerjet`,
@@ -67,10 +67,14 @@ export interface Job {
 export interface JobFilters {
   q?: string
   sector?: Sector
+  /** Which dataset the search covers; absent means PhD scholarships only. */
+  roleType?: RoleType
   role?: string
   /** Country slug, e.g. "united-kingdom" — pick a country before a city. */
   country?: string
   city?: string
+  /** University (organisation) name, matched exactly. */
+  university?: string
   state?: StateCode
   salaryMin?: number
   visa?: boolean

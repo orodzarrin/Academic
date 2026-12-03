@@ -58,10 +58,10 @@ export function ProfileMenu({ email }: { email: string | null | undefined }) {
         aria-expanded={open}
         aria-label={email ? `Profile — signed in as ${email}` : 'Profile — not signed in'}
         title={email ? `Signed in as ${email}` : 'Profile'}
-        className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border bg-card px-3 text-sm font-medium whitespace-nowrap transition-colors hover:border-primary/40"
+        className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border bg-card px-2 text-sm font-medium whitespace-nowrap transition-colors hover:border-primary/40"
       >
         <UserRound className="size-4" aria-hidden="true" />
-        <span className="max-w-[8rem] truncate">{accountName ?? 'Profile'}</span>
+        <span className="hidden max-w-[8rem] truncate sm:inline">{accountName ?? 'Profile'}</span>
         <ChevronDown className="size-3.5 text-muted-foreground" aria-hidden="true" />
       </button>
 
@@ -69,7 +69,7 @@ export function ProfileMenu({ email }: { email: string | null | undefined }) {
         <div
           role="dialog"
           aria-label="Profile"
-          className="absolute top-11 right-0 z-50 w-[19rem] max-w-[calc(100vw-2rem)] rounded-xl border bg-popover p-4 text-popover-foreground shadow-xl"
+          className="fixed inset-x-4 top-[4.5rem] z-50 max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-xl border bg-popover p-4 text-popover-foreground shadow-xl sm:absolute sm:inset-x-auto sm:right-0 sm:top-11 sm:max-h-none sm:w-[19rem] sm:overflow-visible"
         >
           {email ? (
             <>

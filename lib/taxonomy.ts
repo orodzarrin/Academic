@@ -1,6 +1,15 @@
 import { COUNTRIES, WORLD_CITIES } from './locations'
 
 export type Sector = 'academic'
+/**
+ * Which listing dataset a search covers. `position` is university staff
+ * roles (lecturer to professor, from data/academic-positions.json);
+ * `phd` is PhD scholarships (data/jobs.json + data/phd-scholarships-
+ * direct.json); `all` is both. The `sector` query param carries it:
+ * sector=position / sector=phd / sector=all (sector=academic is the legacy
+ * value for `phd`).
+ */
+export type RoleType = 'position' | 'phd' | 'all'
 export type StateCode = 'NSW' | 'VIC' | 'QLD' | 'WA' | 'SA' | 'TAS' | 'ACT' | 'NT'
 export type WorkArrangement = 'onsite' | 'hybrid' | 'remote'
 export type EmploymentType = 'full-time' | 'part-time' | 'contract' | 'scholarship'
@@ -15,7 +24,24 @@ export const ACADEMIC_ROLES: Role[] = [
   { slug: 'phd-scholarship', name: 'PhD Scholarships', sector: 'academic' },
 ]
 
+/**
+ * University staff roles (lecturer to professor) from
+ * data/academic-positions.json. These are the roles behind the "Academic
+ * Position" choice in the search bar and the /jobs filters — the other side
+ * of the board from the PhD scholarships above.
+ */
+export const POSITION_ROLES: Role[] = [
+  { slug: 'lecturer', name: 'Lecturer', sector: 'academic' },
+  { slug: 'postdoctoral-research-fellow', name: 'Postdoctoral Research Fellow', sector: 'academic' },
+  { slug: 'assistant-professor', name: 'Assistant Professor', sector: 'academic' },
+  { slug: 'research-fellow', name: 'Research Fellow', sector: 'academic' },
+  { slug: 'associate-professor', name: 'Associate Professor', sector: 'academic' },
+]
+
 export const ALL_ROLES = [...ACADEMIC_ROLES]
+
+/** Every role slug the board accepts in a filter, staff roles included. */
+export const ALL_KNOWN_ROLES = [...ACADEMIC_ROLES, ...POSITION_ROLES]
 
 export interface City {
   slug: string
@@ -148,7 +174,7 @@ export const SALARY_OPTIONS = [
 ]
 
 export function getRole(slug: string) {
-  return ALL_ROLES.find((role) => role.slug === slug)
+  return ALL_KNOWN_ROLES.find((role) => role.slug === slug)
 }
 
 export function getCity(slug: string) {

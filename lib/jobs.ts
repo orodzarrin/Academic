@@ -1,8 +1,8 @@
 import dataset from '@/data/jobs.json'
 import directPhdDataset from '@/data/phd-scholarships-direct.json'
 import { SAMPLE_JOBS } from './data/sample-jobs'
-import { getAcademicPositions } from './academic-positions'
-import { ACADEMIC_ROLES, ALL_ROLES, CIVIL_SPECIALISMS, STATES, countrySlug, getWorldCity, inferCountryForCity, isKnownCountry as isKnownCountrySlug, isKnownWorldCity, type Sector, type StateCode } from './taxonomy'
+import { getAcademicPositions, POSITION_ROLE_SLUGS } from './academic-positions'
+import { ACADEMIC_ROLES, ALL_KNOWN_ROLES, CIVIL_SPECIALISMS, STATES, countrySlug, getWorldCity, inferCountryForCity, isKnownCountry as isKnownCountrySlug, isKnownWorldCity, type RoleType, type Sector, type StateCode } from './taxonomy'
 import type { Job, JobFilters } from './types'
 
 /*
@@ -114,6 +114,7 @@ function matchesFilters(job: Job, filters: JobFilters) {
   // (Cambridge is in both the UK and the US), so the pair disambiguates.
   if (filters.country && countrySlug(job.country) !== filters.country) return false
   if (filters.city && job.city !== filters.city) return false
+  if (filters.university && job.organisation !== filters.university) return false
   if (filters.state && job.state !== filters.state) return false
   if (filters.visa && !job.visaSponsorship) return false
   if (filters.fullTime && job.employmentType !== 'full-time') return false
@@ -147,7 +148,23 @@ function matchesFilters(job: Job, filters: JobFilters) {
 }
 
 export async function getJobs(filters: JobFilters = {}): Promise<Job[]> {
-  return JOBS.filter((job) => matchesFilters(job, filters))
+  /*
+   * The role type chooses the dataset. No choice keeps the old behaviour —
+   * PhD scholarships only — so the PhD pages, hero stats, counts and alerts
+   * never see staff roles. Two exceptions: an explicit "All roles" choice
+   * searches both datasets, and a staff roleSlug (lecturer, professor, ...)
+   * can only match academic positions, so it searches those — unless the
+   * caller locked the sector to PhD (the /academic page), which stays PhD.
+   */
+  const positions = await getAcademicPositions()
+  let pool: Job[]
+  if (filters.roleType === 'position') pool = positions
+  else if (filters.roleType === 'phd') pool = JOBS
+  else if (filters.roleType === 'all') pool = [...positions, ...JOBS].sort(byNewest)
+  else if (filters.role && POSITION_ROLE_SLUGS.includes(filters.role) && filters.sector !== 'academic')
+    pool = positions
+  else pool = JOBS
+  return pool.filter((job) => matchesFilters(job, filters))
 }
 
 export async function getJobBySlug(slug: string): Promise<Job | undefined> {
@@ -206,7 +223,7 @@ export async function getAllJobSlugs(): Promise<
 
 /** Used to reject junk filter values instead of serving a soft-404. */
 export function isKnownRole(slug?: string) {
-  return !slug || ALL_ROLES.some((role) => role.slug === slug)
+  return !slug || ALL_KNOWN_ROLES.some((role) => role.slug === slug)
 }
 
 export function isKnownCountry(slug?: string) {
@@ -236,12 +253,28 @@ export function parseFilters(params: RawSearchParams): JobFilters {
   const city = rawCity && getWorldCity(rawCity) ? rawCity : undefined
   const resolvedCountry = country ?? inferCountryForCity(rawCity)
 
+  /*
+   * The `sector` param carries the role type: position = university staff
+   * roles, phd = PhD scholarships, all = both. `academic` is the legacy
+   * value the old single-option search bar sent — it still means PhD.
+   */
+  const roleType: RoleType | undefined =
+    sector === 'position'
+      ? 'position'
+      : sector === 'phd' || sector === 'academic'
+        ? 'phd'
+        : sector === 'all'
+          ? 'all'
+          : undefined
+
   return {
     q: get('q')?.slice(0, 100),
     sector: sector === 'academic' ? sector : undefined,
+    roleType,
     role: get('role'),
     country: resolvedCountry,
     city,
+    university: get('university')?.slice(0, 120),
     state: STATES.some((s) => s.code === state) ? (state as StateCode) : undefined,
     salaryMin: Number.isFinite(salary) && salary > 0 ? salary : undefined,
     visa: get('visa') === '1',

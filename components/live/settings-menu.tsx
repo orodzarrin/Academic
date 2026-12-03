@@ -143,17 +143,27 @@ export function SettingsMenu() {
         aria-expanded={open}
         aria-label="Settings"
         title="Settings"
-        className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border bg-card px-3 text-sm font-medium whitespace-nowrap transition-colors hover:border-primary/40"
+        className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border bg-card px-2 text-sm font-medium whitespace-nowrap transition-colors hover:border-primary/40"
       >
         <Settings className="size-4" aria-hidden="true" />
         <span className="hidden md:inline">Settings</span>
       </button>
 
+      {/*
+       * On phones the panel is a viewport-anchored sheet (fixed, inset-x-4):
+       * anchored to the gear button with `absolute right-0 w-[21rem]` it
+       * overflowed the left edge, because the button sits ~125px left of the
+       * viewport's right edge (Profile + hamburger are to its right) while
+       * the panel is 336px wide. The sticky header has backdrop-blur, so it
+       * is the containing block for fixed descendants and spans the full
+       * viewport width — the sheet lands 16px from each edge, just below
+       * the 4rem header. From sm up it is the old button-anchored dropdown.
+       */}
       {open && (
         <div
           role="dialog"
           aria-label="Settings"
-          className="absolute top-11 right-0 z-50 w-[21rem] max-w-[calc(100vw-2rem)] rounded-xl border bg-popover p-4 text-popover-foreground shadow-xl"
+          className="fixed inset-x-4 top-[4.5rem] z-50 max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-xl border bg-popover p-4 text-popover-foreground shadow-xl sm:absolute sm:inset-x-auto sm:right-0 sm:top-11 sm:max-h-none sm:w-[21rem] sm:overflow-visible"
         >
           <div className="flex items-center justify-between">
             <h2 className="font-semibold">Settings</h2>

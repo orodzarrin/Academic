@@ -8,7 +8,10 @@ import type { Job } from './types'
  *
  * These live in data/academic-positions.json, NOT in data/jobs.json, so the
  * nightly PhD ingest (scripts/ingest-jobs.mjs) never touches them, and they
- * never leak into the PhD counts, hero stats, role categories or /jobs search.
+ * never leak into the PhD counts, hero stats or role categories. They ARE
+ * searchable on /jobs when the visitor picks the "Academic Position" role
+ * type (or "All roles"), and they have their own filterable page at
+ * /academic-positions — see getJobs in lib/jobs.ts.
  * They are shown on the home page (first section), on /academic-positions,
  * and linked from the header — in that order, before the PhD Scholarship
  * sections, with Find a supervisor last.
@@ -43,6 +46,9 @@ function isOpen(job: Job) {
 }
 
 const POSITIONS: Job[] = FILE.jobs.filter(isOpen).sort(byNewest)
+
+/** Role slugs that belong to this dataset (staff roles, never PhD). */
+export const POSITION_ROLE_SLUGS: string[] = [...new Set(POSITIONS.map((job) => job.roleSlug))]
 
 export async function getAcademicPositions(): Promise<Job[]> {
   return POSITIONS

@@ -71,7 +71,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b bg-background/90 backdrop-blur supports-[backdrop-filter]:bg-background/75">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-4 sm:px-6 lg:px-8">
         <Logo />
 
         {/*
@@ -80,7 +80,7 @@ export function SiteHeader() {
          * narrower. Everything is nowrap: a wrapped label is what made the
          * bar look ragged.
          */}
-        <nav aria-label="Main" className="hidden items-center gap-0.5 xl:flex">
+        <nav aria-label="Main" className="hidden items-center gap-0 xl:flex">
           {NAV_ITEMS.map((item) => {
             const active = pathname.startsWith(item.href.split('?')[0])
             return (
@@ -89,7 +89,7 @@ export function SiteHeader() {
                 href={item.href}
                 aria-current={active ? 'page' : undefined}
                 className={cn(
-                  'rounded-md px-2 py-2 text-sm font-medium whitespace-nowrap transition-colors hover:bg-muted hover:text-foreground',
+                  'rounded-md px-1 py-2 text-sm font-medium whitespace-nowrap transition-colors hover:bg-muted hover:text-foreground',
                   active ? 'text-primary' : 'text-muted-foreground',
                 )}
               >

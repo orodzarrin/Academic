@@ -15,6 +15,7 @@ import {
 } from '@/lib/format'
 import { getAllJobSlugs, getJobBySlug, getRelatedJobs, IS_DEMO_DATA } from '@/lib/jobs'
 import { getCity, getRole } from '@/lib/taxonomy'
+import { POSITION_ROLE_SLUGS } from '@/lib/academic-positions'
 import type { Job } from '@/lib/types'
 import { getUniversityUrl } from '@/lib/university-links'
 
@@ -103,7 +104,12 @@ export default async function JobPage({ params }: { params: Params }) {
   if (!job) notFound()
   const related = await getRelatedJobs(job)
   const role = getRole(job.roleSlug)
-  const sectorLabel = 'PhD Scholarship'
+  // Staff roles are academic positions, not PhD scholarships — the eyebrow
+  // (from getRole) already says so, and the breadcrumb should point at the
+  // positions page instead of the PhD page.
+  const isPosition = POSITION_ROLE_SLUGS.includes(job.roleSlug)
+  const sectorLabel = isPosition ? 'Academic Position' : 'PhD Scholarship'
+  const sectorHref = isPosition ? '/academic-positions' : `/${job.sector}`
   const jsonLd = IS_DEMO_DATA ? null : jobPostingJsonLd(job)
   const attribution = job.source ? SOURCE_ATTRIBUTION[job.source] : undefined
 
@@ -134,7 +140,7 @@ export default async function JobPage({ params }: { params: Params }) {
         title={job.title}
         description={job.summary}
         breadcrumbs={[
-          { label: sectorLabel, href: `/${job.sector}` },
+          { label: sectorLabel, href: sectorHref },
           { label: job.title, href: `/jobs/${job.slug}` },
         ]}
       >

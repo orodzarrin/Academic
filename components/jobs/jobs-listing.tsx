@@ -10,17 +10,19 @@ interface JobsListingProps {
   filters: Filters
   lockSector?: boolean
   lockCity?: boolean
+  /** Universities to offer in the University filter, with their country slug. */
+  universities?: { name: string; country: string }[]
 }
 
 function countActive(filters: Filters, lockSector?: boolean, lockCity?: boolean) {
   return Object.entries(filters).filter(([key, value]) => {
-    if (lockSector && key === 'sector') return false
+    if (lockSector && (key === 'sector' || key === 'roleType')) return false
     if (lockCity && (key === 'city' || key === 'country')) return false
     return Boolean(value)
   }).length
 }
 
-export async function JobsListing({ action, filters, lockSector, lockCity }: JobsListingProps) {
+export async function JobsListing({ action, filters, lockSector, lockCity, universities }: JobsListingProps) {
   const jobs = await getJobs(filters)
   const activeCount = countActive(filters, lockSector, lockCity)
 
@@ -39,6 +41,7 @@ export async function JobsListing({ action, filters, lockSector, lockCity }: Job
           filters={filters}
           lockSector={lockSector}
           lockCity={lockCity}
+          universities={universities}
           activeCount={activeCount}
         />
       </aside>

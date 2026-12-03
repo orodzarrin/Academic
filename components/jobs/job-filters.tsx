@@ -9,8 +9,10 @@ import {
   ACADEMIC_ROLES,
   CIVIL_SPECIALISMS,
   COUNTRIES,
+  POSITION_ROLES,
   SALARY_OPTIONS,
   WORLD_CITIES,
+  countrySlug,
   getWorldCities,
   inferCountryForCity,
 } from '@/lib/taxonomy'
@@ -22,6 +24,8 @@ interface JobFiltersProps {
   filters: Filters
   lockSector?: boolean
   lockCity?: boolean
+  /** Universities to offer in the University filter, with their country slug. */
+  universities?: { name: string; country: string }[]
   activeCount: number
 }
 
@@ -54,7 +58,7 @@ function Toggle({ name, label, checked }: { name: string; label: string; checked
   )
 }
 
-export function JobFilters({ action, filters, lockSector, lockCity, activeCount }: JobFiltersProps) {
+export function JobFilters({ action, filters, lockSector, lockCity, universities, activeCount }: JobFiltersProps) {
   const [open, setOpen] = useState(false)
   const router = useRouter()
   const [isPending, startTransition] = useTransition()
@@ -67,6 +71,17 @@ export function JobFilters({ action, filters, lockSector, lockCity, activeCount 
   const cities = country ? getWorldCities(country) : filters.city ? WORLD_CITIES : []
   const cityDisabled = !country && !filters.city
 
+  // Universities narrow with the country, like cities do — but an already
+  // active university is always kept in the list so changing the country
+  // never silently swaps it for another university on submit.
+  const allUniversities = universities ?? []
+  const universityOptions = country
+    ? allUniversities.filter((entry) => countrySlug(entry.country) === country)
+    : [...allUniversities]
+  if (filters.university && !universityOptions.some((entry) => entry.name === filters.university)) {
+    universityOptions.unshift({ name: filters.university, country: '' })
+  }
+
   function navigate(form: HTMLFormElement) {
     const params = new URLSearchParams()
     for (const [key, value] of new FormData(form)) {
@@ -76,7 +91,10 @@ export function JobFilters({ action, filters, lockSector, lockCity, activeCount 
     startTransition(() => router.push(query ? `${action}?${query}` : action, { scroll: false }))
   }
 
-  const roleGroups = [{ label: 'Academic', roles: ACADEMIC_ROLES, sector: 'academic' }]
+  const roleGroups = [
+    { label: 'Academic Position', roles: POSITION_ROLES },
+    { label: 'PhD Scholarship', roles: ACADEMIC_ROLES },
+  ]
 
   return (
     <div>
@@ -116,6 +134,38 @@ export function JobFilters({ action, filters, lockSector, lockCity, activeCount 
             </Link>
           )}
         </div>
+
+        {/*
+         * On a locked page (/academic locks to PhD, /academic-positions locks
+         * to staff roles) the role type is not a choice, but it still has to
+         * travel with every submit or the next filter would silently drop
+         * back to the other dataset.
+         */}
+        {lockSector && (
+          <input type="hidden" name="sector" value={filters.sector ?? filters.roleType ?? ''} />
+        )}
+
+        {!lockSector && (
+          <Fieldset legend="Role type">
+            <label htmlFor="filter-sector" className="sr-only">
+              Role type
+            </label>
+            <select
+              id="filter-sector"
+              name="sector"
+              defaultValue={filters.roleType ?? 'phd'}
+              className={selectClass}
+            >
+              <option value="all">All roles</option>
+              <option value="position">Academic Position — Lecturer / Professor</option>
+              <option value="phd">PhD Scholarship — For PhD students</option>
+            </select>
+            <p className="mt-1.5 text-xs text-muted-foreground">
+              Academic Position is for lecturer / professor roles. PhD Scholarship is for PhD
+              students.
+            </p>
+          </Fieldset>
+        )}
 
         <Fieldset legend="Keywords">
           <label htmlFor="filter-q" className="sr-only">
@@ -212,6 +262,28 @@ export function JobFilters({ action, filters, lockSector, lockCity, activeCount 
                 </select>
               </div>
             </div>
+          </Fieldset>
+        )}
+
+        {universities && universities.length > 0 && (
+          <Fieldset legend="University">
+            <label htmlFor="filter-university" className="sr-only">
+              University
+            </label>
+            <select
+              id="filter-university"
+              name="university"
+              key={country}
+              defaultValue={filters.university ?? ''}
+              className={selectClass}
+            >
+              <option value="">All universities</option>
+              {universityOptions.map((entry) => (
+                <option key={entry.name} value={entry.name}>
+                  {entry.name}
+                </option>
+              ))}
+            </select>
           </Fieldset>
         )}
 

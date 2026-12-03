@@ -28,7 +28,7 @@ export function ThemeToggle() {
       aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}
       aria-pressed={dark}
       title={dark ? 'Dark mode — switch to light' : 'Light mode — switch to dark'}
-      className="relative inline-flex h-9 w-16 shrink-0 items-center rounded-full border bg-card px-1 transition-colors hover:border-primary/40"
+      className="relative inline-flex h-9 w-14 shrink-0 items-center rounded-full border bg-card px-1 transition-colors hover:border-primary/40"
     >
       <Sun className="absolute left-2 size-4 text-amber-500" aria-hidden="true" />
       <Moon className="absolute right-2 size-4 text-primary" aria-hidden="true" />
@@ -36,7 +36,7 @@ export function ThemeToggle() {
         aria-hidden="true"
         className={cn(
           'relative z-10 flex size-7 items-center justify-center rounded-full bg-accent text-accent-foreground shadow-sm transition-transform',
-          dark ? 'translate-x-7' : 'translate-x-0',
+          dark ? 'translate-x-5' : 'translate-x-0',
         )}
       >
         {dark ? <Moon className="size-4" /> : <Sun className="size-4" />}
