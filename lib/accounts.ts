@@ -1,4 +1,4 @@
-import { CITIES, STATES, type Sector, type StateCode } from './taxonomy'
+import { CITIES, STATES, type RoleType, type Sector, type StateCode } from './taxonomy'
 import type { DigestFrequency } from './auth'
 import type { JobFilters } from './types'
 
@@ -24,12 +24,53 @@ export const DIGEST_LABEL: Record<DigestFrequency, string> = {
 export interface ListCriteria {
   /** Space-separated; every term must appear somewhere in the ad. */
   keywords?: string
+  /**
+   * Which dataset the list covers: `position` = academic positions,
+   * `phd` = PhD scholarships, `all` = both. Stored explicitly on every
+   * list saved since role types were introduced, so it is never confused
+   * with a list saved before they existed (those map to `phd` — see
+   * normalizeRoleType).
+   */
+  roleType?: RoleType
+  /**
+   * Legacy field, kept only so lists saved before role types existed can
+   * still be read: the only value ever stored is `academic`, the board's
+   * old value for `phd`. Never written by new saves.
+   */
   sector?: Sector
   state?: StateCode
   /** City slug, e.g. `sydney`. */
   city?: string
   minSalary?: number
   visaOnly?: boolean
+}
+
+/**
+ * The role type a list covers, with legacy lists mapped, never dropped.
+ * Lists saved before role types existed have no `roleType`: they only ever
+ * received PhD scholarships (the digest used to read data/jobs.json only),
+ * and `academic` is the board's own legacy value for `phd` (see
+ * lib/jobs.ts), so both map to `phd` — an old subscriber keeps receiving
+ * exactly what they received before.
+ */
+export function normalizeRoleType(criteria: {
+  roleType?: unknown
+  sector?: unknown
+}): RoleType {
+  if (
+    criteria.roleType === 'position' ||
+    criteria.roleType === 'phd' ||
+    criteria.roleType === 'all'
+  ) {
+    return criteria.roleType
+  }
+  return 'phd'
+}
+
+/** A stored list with its legacy fields resolved to the current shape. */
+export function normalizeCriteria(criteria: ListCriteria): ListCriteria {
+  const { sector: _legacySector, ...rest } = criteria
+  return { ...rest, roleType: normalizeRoleType(criteria) }
 }
 
 export interface SavedList {
@@ -72,9 +113,19 @@ export function validateList(
 
   const keywords = text(data.keywords, 120)
 
+  const roleTypeRaw = text(data.roleType, 20)
   const sectorRaw = text(data.sector, 20)
-  const sector = sectorRaw === 'academic' ? (sectorRaw as Sector) : undefined
-  if (sectorRaw && !sector) errors.push('Choose academic, or leave it blank.')
+  let roleType: RoleType | undefined
+  if (roleTypeRaw === 'position' || roleTypeRaw === 'phd' || roleTypeRaw === 'all') {
+    roleType = roleTypeRaw
+  } else if (roleTypeRaw) {
+    errors.push('Choose Academic Position, PhD Scholarship, or All roles.')
+  } else if (sectorRaw === 'academic') {
+    // Legacy form field: `academic` is the board's old value for PhD.
+    roleType = 'phd'
+  } else if (sectorRaw) {
+    errors.push('Choose a role type, or leave it blank.')
+  }
 
   const stateRaw = text(data.state, 3).toUpperCase()
   const state = STATES.some((entry) => entry.code === stateRaw) ? (stateRaw as StateCode) : undefined
@@ -99,7 +150,7 @@ export function validateList(
 
   const criteria: ListCriteria = {
     ...(keywords ? { keywords } : {}),
-    ...(sector ? { sector } : {}),
+    ...(roleType ? { roleType } : {}),
     ...(state ? { state } : {}),
     ...(city ? { city: city!.slug } : {}),
     ...(minSalary ? { minSalary } : {}),
@@ -108,7 +159,7 @@ export function validateList(
 
   // A list with no filters would email everything, every day.
   if (Object.keys(criteria).length === 0) {
-    errors.push('Add at least one filter — keywords, academic, location, salary or visa.')
+    errors.push('Add at least one filter — keywords, role type, location, salary or visa.')
   }
 
   return errors.length > 0 ? { ok: false, errors } : { ok: true, value: { name, criteria } }
@@ -131,7 +182,7 @@ export function validateDigest(
 export function criteriaToFilters(criteria: ListCriteria): JobFilters {
   return {
     q: criteria.keywords,
-    sector: criteria.sector,
+    roleType: normalizeRoleType(criteria),
     state: criteria.state,
     city: criteria.city,
     salaryMin: criteria.minSalary,
@@ -142,7 +193,14 @@ export function criteriaToFilters(criteria: ListCriteria): JobFilters {
 export function describeCriteria(criteria: ListCriteria): string {
   const parts: string[] = []
 
-  if (criteria.sector) parts.push('Academic')
+  const roleType = normalizeRoleType(criteria)
+  parts.push(
+    roleType === 'position'
+      ? 'Academic Position'
+      : roleType === 'phd'
+        ? 'PhD Scholarship'
+        : 'All roles',
+  )
   if (criteria.keywords) parts.push(`“${criteria.keywords}”`)
   if (criteria.city) parts.push(CITIES.find((city) => city.slug === criteria.city)?.name ?? criteria.city)
   if (criteria.state) parts.push(criteria.state)
@@ -156,7 +214,7 @@ export function describeCriteria(criteria: ListCriteria): string {
 export function criteriaToHref(criteria: ListCriteria): string {
   const params = new URLSearchParams()
   if (criteria.keywords) params.set('q', criteria.keywords)
-  if (criteria.sector) params.set('sector', criteria.sector)
+  params.set('sector', normalizeRoleType(criteria))
   if (criteria.state) params.set('state', criteria.state)
   if (criteria.city) params.set('city', criteria.city)
   if (criteria.minSalary) params.set('salary', String(criteria.minSalary))

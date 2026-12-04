@@ -4,6 +4,14 @@ const nextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
   },
+  async redirects() {
+    return [
+      // Old PhD routes, dead since the nav moved to /academic: send them
+      // to the PhD scholarships page instead of a 404.
+      { source: '/phd', destination: '/academic', permanent: true },
+      { source: '/phd-scholarships', destination: '/academic', permanent: true },
+    ]
+  },
   async headers() {
     return [
       {

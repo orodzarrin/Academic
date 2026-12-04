@@ -48,7 +48,7 @@ export function ListsManager({ email, lists, counts, digest }: ListsManagerProps
         body: JSON.stringify({
           name: data.name,
           keywords: data.keywords,
-          sector: data.sector,
+          roleType: data.roleType,
           state: data.state,
           city: data.city,
           minSalary: data.minSalary,
@@ -292,13 +292,14 @@ export function ListsManager({ email, lists, counts, digest }: ListsManagerProps
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <div>
-              <label htmlFor="sector" className="mb-1.5 block text-sm font-medium">
-                Sector
+              <label htmlFor="roleType" className="mb-1.5 block text-sm font-medium">
+                Role type
               </label>
-              <select id="sector" name="sector" defaultValue="" className={fieldClass}>
-                <option value="">All phd scholarship roles</option>
-                <option value="academic">Academic only</option>
-                </select>
+              <select id="roleType" name="roleType" defaultValue="all" className={fieldClass}>
+                <option value="all">All roles</option>
+                <option value="position">Academic Position — Lecturer / Professor</option>
+                <option value="phd">PhD Scholarship — For PhD students</option>
+              </select>
             </div>
             <div>
               <label htmlFor="city" className="mb-1.5 block text-sm font-medium">

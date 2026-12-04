@@ -87,9 +87,29 @@ const sydneyToday = () =>
  * Mirrors the board's own filters for the fields a saved list can carry. If this
  * drifts from lib/jobs.ts, a subscriber would be emailed jobs they cannot
  * reproduce in the UI, so both sides only ever support the same six filters.
+ *
+ * Role type is the dataset: `phd` = PhD scholarships, `position` = academic
+ * positions, `all` = both. Lists saved before role types existed have no
+ * roleType — they only ever received PhD scholarships (this script used to
+ * read data/jobs.json only), and `academic` is the board's legacy value for
+ * `phd`, so both map to `phd` and the subscriber keeps receiving exactly
+ * what they received before. Keep this in step with normalizeRoleType in
+ * lib/accounts.ts.
  */
+function normalizeRoleType(criteria) {
+  if (
+    criteria.roleType === 'position' ||
+    criteria.roleType === 'phd' ||
+    criteria.roleType === 'all'
+  ) {
+    return criteria.roleType
+  }
+  return 'phd'
+}
+
 export function matchesList(criteria, job) {
-  if (criteria.sector && job.sector !== criteria.sector) return false
+  const wanted = normalizeRoleType(criteria)
+  if (wanted !== 'all' && job._digestRoleType !== wanted) return false
   if (criteria.state && job.state !== criteria.state) return false
   if (criteria.city && job.city !== criteria.city) return false
   if (criteria.visaOnly && !job.visaSponsorship) return false
@@ -281,10 +301,37 @@ async function main() {
     return
   }
 
-  const snapshot = JSON.parse(await readFile(join(HERE, '..', 'data', 'jobs.json'), 'utf8'))
+  // All three datasets: PhD scholarships (jobs.json + the direct file) and
+  // academic positions. Each job is tagged with the dataset it came from so
+  // matchesList can tell PhD alerts from position alerts. The direct PhD
+  // file is deduped against jobs.json exactly like lib/jobs.ts does.
+  const phdSnapshot = JSON.parse(await readFile(join(HERE, '..', 'data', 'jobs.json'), 'utf8'))
+  const directSnapshot = JSON.parse(
+    await readFile(join(HERE, '..', 'data', 'phd-scholarships-direct.json'), 'utf8'),
+  )
+  const positionsSnapshot = JSON.parse(
+    await readFile(join(HERE, '..', 'data', 'academic-positions.json'), 'utf8'),
+  )
   const today = sydneyToday()
-  const jobs = (snapshot.jobs || []).filter((job) => !job.closingDate || job.closingDate >= today)
-  log(`${jobs.length} open listings in the ${snapshot.generatedAt || 'current'} snapshot`)
+  const isOpen = (job) => !job.closingDate || job.closingDate >= today
+  const titleKey = (job) =>
+    `${job.organisation}::${job.title}`.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
+  const phdJobs = (phdSnapshot.jobs || []).filter(isOpen)
+  const directPhd = (directSnapshot.jobs || [])
+    .filter(isOpen)
+    .filter(
+      (job) =>
+        !phdJobs.some((live) => live.slug === job.slug || titleKey(live) === titleKey(job)),
+    )
+  const positionJobs = (positionsSnapshot.jobs || []).filter(isOpen)
+  const jobs = [
+    ...phdJobs.map((job) => ({ ...job, _digestRoleType: 'phd' })),
+    ...directPhd.map((job) => ({ ...job, _digestRoleType: 'phd' })),
+    ...positionJobs.map((job) => ({ ...job, _digestRoleType: 'position' })),
+  ]
+  log(
+    `${jobs.length} open listings (${phdJobs.length + directPhd.length} PhD scholarships, ${positionJobs.length} academic positions)`,
+  )
 
   const subscribers = (await redis(['SMEMBERS', 'digest:users'])) || []
   log(`${subscribers.length} account(s) with email alerts switched on`)
