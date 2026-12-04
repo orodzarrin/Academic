@@ -85,7 +85,7 @@ function jobPostingJsonLd(job: Job) {
     ...(hasSalary && {
       baseSalary: {
         '@type': 'MonetaryAmount',
-        currency: 'AUD',
+        currency: job.salaryCurrency ?? 'AUD',
         value: {
           '@type': 'QuantitativeValue',
           ...(job.salaryMin ? { minValue: job.salaryMin } : {}),

@@ -1,6 +1,5 @@
 import Link from 'next/link'
 import { Logo } from '@/components/logo'
-import { SOURCE_ATTRIBUTION } from '@/lib/format'
 import { DATA_UPDATED_AT, IS_DEMO_DATA } from '@/lib/jobs'
 import { ACADEMIC_ROLES } from '@/lib/taxonomy'
 
@@ -81,20 +80,8 @@ export function SiteFooter() {
               <span>Preview listings are sample data.</span>
             ) : (
               <span>
-                Listings aggregated from{' '}
-                {Object.values(SOURCE_ATTRIBUTION).map((source, index) => (
-                  <span key={source.label}>
-                    <a
-                      href={source.url}
-                      target="_blank"
-                      rel="nofollow noopener noreferrer"
-                      className="hover:text-primary-foreground"
-                    >
-                      {source.label}
-                    </a>
-                    {index < Object.values(SOURCE_ATTRIBUTION).length - 1 ? ', ' : '.'}
-                  </span>
-                ))}
+                Listings collected directly from official university websites — never from
+                aggregators.
               </span>
             )}
           </p>

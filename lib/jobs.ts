@@ -1,5 +1,6 @@
 import dataset from '@/data/jobs.json'
 import directPhdDataset from '@/data/phd-scholarships-direct.json'
+import lastRefresh from '@/data/last-refresh.json'
 import { SAMPLE_JOBS } from './data/sample-jobs'
 import { getAcademicPositions, POSITION_ROLE_SLUGS } from './academic-positions'
 import { ACADEMIC_ROLES, ALL_KNOWN_ROLES, CIVIL_SPECIALISMS, POSITION_ROLES, STATES, countrySlug, getWorldCity, inferCountryForCity, isKnownCountry as isKnownCountrySlug, isKnownWorldCity, type RoleType, type Sector, type StateCode } from './taxonomy'
@@ -8,10 +9,14 @@ import type { Job, JobFilters } from './types'
 /*
  * Data access layer. Every page reads jobs through these async functions.
  *
- * Live listings live in data/jobs.json, which scripts/ingest-jobs.mjs refreshes
- * from the Adzuna AU API on a 6am schedule (see .github/workflows/refresh-jobs.yml).
- * The file is committed so the site stays statically rendered, and each deploy
- * picks up the newest snapshot.
+ * Live listings live in data/jobs.json (PhD scholarships) and
+ * data/academic-positions.json (staff roles), collected directly from the
+ * universities' own official pages — never from aggregators — and re-checked
+ * every morning by scripts/refresh-academic.mjs (see
+ * .github/workflows/refresh-academic-daily.yml). The files are committed so
+ * the site stays statically rendered, and each deploy picks up the newest
+ * snapshot. Do NOT run scripts/ingest-jobs.mjs against these files: it is
+ * aggregator-based and would replace the direct listings with aggregator ads.
  *
  * The bundled sample listings are only used when NEXT_PUBLIC_DEMO_JOBS=1 and no
  * live data exists yet, so the design can be reviewed before the first sync.
@@ -88,7 +93,11 @@ const DIRECT_PHDS: Job[] = DIRECT_FILE.jobs
 const ALL_LIVE_JOBS: Job[] = [...LIVE_JOBS, ...DIRECT_PHDS].sort(byNewest)
 
 export const IS_DEMO_DATA = LIVE_JOBS.length === 0 && DEMO_ENABLED
-export const DATA_UPDATED_AT = FILE.generatedAt
+// The real last-refresh time, written by scripts/refresh-academic.mjs on every
+// daily run (data/last-refresh.json). Falls back to the jobs snapshot time
+// when the file has no timestamp yet.
+export const DATA_UPDATED_AT =
+  (lastRefresh as { refreshedAt?: string | null }).refreshedAt ?? FILE.generatedAt
 export const HAS_LIVE_DATA = LIVE_JOBS.length > 0
 
 const JOBS: Job[] = IS_DEMO_DATA

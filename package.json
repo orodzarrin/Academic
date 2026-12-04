@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "ingest": "node scripts/ingest-jobs.mjs"
+    "ingest": "node scripts/ingest-jobs.mjs",
+    "refresh-academic": "node scripts/refresh-academic.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",
