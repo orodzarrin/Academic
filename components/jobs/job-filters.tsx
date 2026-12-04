@@ -91,10 +91,19 @@ export function JobFilters({ action, filters, lockSector, lockCity, universities
     startTransition(() => router.push(query ? `${action}?${query}` : action, { scroll: false }))
   }
 
-  const roleGroups = [
-    { label: 'Academic Position', roles: POSITION_ROLES },
-    { label: 'PhD Scholarship', roles: ACADEMIC_ROLES },
-  ]
+  /*
+   * On a page locked to one role type, the Role dropdown offers only that
+   * type's roles: /academic-positions is staff roles only, so the PhD
+   * Scholarship group must not appear there (PhD scholarships live in their
+   * own section). Everywhere else both groups stay, exactly as before.
+   */
+  const roleGroups =
+    lockSector && filters.roleType === 'position'
+      ? [{ label: 'Academic Position', roles: POSITION_ROLES }]
+      : [
+          { label: 'Academic Position', roles: POSITION_ROLES },
+          { label: 'PhD Scholarship', roles: ACADEMIC_ROLES },
+        ]
 
   return (
     <div>
