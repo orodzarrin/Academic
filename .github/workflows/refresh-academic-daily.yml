@@ -1,0 +1,55 @@
+name: Refresh academic listings daily
+
+# 06:00 Australia/Sydney during daylight saving (AEDT, UTC+11).
+# During standard time (AEST, UTC+10) this runs at 05:00 local — never later than 6am.
+#
+# HOW TO INSTALL (workflow files cannot be pushed through the GitHub API):
+#   1. Open https://github.com/orodzarrin/Academic in Chrome.
+#   2. Go to .github/workflows/ and click "Add file" > "Upload files".
+#   3. Upload this file (refresh-academic-daily.yml) and commit to main.
+#   4. Check the Actions tab the next morning: the run should be green and,
+#      when anything changed, a "chore(data): daily academic refresh" commit
+#      appears. The site redeploys automatically on push.
+on:
+  schedule:
+    - cron: '0 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-academic
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Re-checks every direct listing against its own university posting
+      # page, prunes closed/expired ones, and writes data/last-refresh.json.
+      # No API keys needed. Pages it cannot reach are kept and flagged.
+      - name: Refresh academic listings
+        run: node scripts/refresh-academic.mjs
+
+      - name: Commit refreshed snapshot
+        run: |
+          if git diff --quiet -- data/jobs.json data/phd-scholarships-direct.json data/academic-positions.json data/last-refresh.json; then
+            echo "No changes to academic listings"
+            exit 0
+          fi
+          # Vercel Hobby refuses to deploy commits whose author is not a project
+          # collaborator on private repos (GitHub's actions@users.noreply.github.com
+          # bot identity is rejected as "Deployment Blocked"). Committing as the
+          # repo owner keeps every daily snapshot deployable.
+          git config user.name "orodzarrin"
+          git config user.email "orod.zarrin@gmail.com"
+          git add data/jobs.json data/phd-scholarships-direct.json data/academic-positions.json data/last-refresh.json
+          git commit -m "chore(data): daily academic refresh"
+          git push
