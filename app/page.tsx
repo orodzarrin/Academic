@@ -75,7 +75,7 @@ export default async function HomePage() {
         href="/jobs?visa=1"
         linkLabel="All visa sponsored scholarships"
       />
-      <CityGrid counts={counts.byCity} />
+      <CityGrid counts={counts.byCity} positionsCounts={counts.byCityPositions} />
       <AcademicsTeaser />
     </>
   )

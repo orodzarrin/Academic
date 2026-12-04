@@ -201,6 +201,7 @@ export async function getJobCounts() {
     academic: 0,
     visa: 0,
     byCity: {} as Record<string, number>,
+    byCityPositions: {} as Record<string, number>,
     byRole: {} as Record<string, number>,
   }
 
@@ -209,6 +210,13 @@ export async function getJobCounts() {
     if (job.visaSponsorship) counts.visa++
     counts.byCity[job.city] = (counts.byCity[job.city] ?? 0) + 1
     counts.byRole[job.roleSlug] = (counts.byRole[job.roleSlug] ?? 0) + 1
+  }
+
+  // Academic positions live in their own dataset, counted separately so
+  // city cards can label each kind (PhD scholarships vs academic
+  // positions) instead of a bare "jobs" total.
+  for (const position of await getAcademicPositions()) {
+    counts.byCityPositions[position.city] = (counts.byCityPositions[position.city] ?? 0) + 1
   }
 
   return counts

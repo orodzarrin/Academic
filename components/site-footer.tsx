@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { Logo } from '@/components/logo'
 import { SOURCE_ATTRIBUTION } from '@/lib/format'
 import { DATA_UPDATED_AT, IS_DEMO_DATA } from '@/lib/jobs'
-import { ACADEMIC_ROLES, CITIES } from '@/lib/taxonomy'
+import { ACADEMIC_ROLES } from '@/lib/taxonomy'
 
 const updatedLabel = DATA_UPDATED_AT
   ? new Intl.DateTimeFormat('en-AU', {
@@ -25,8 +25,8 @@ export function SiteFooter() {
       links: ACADEMIC_ROLES.map((role) => ({ href: `/academic?role=${role.slug}`, label: role.name })),
     },
     {
-      title: 'Jobs by City',
-      links: CITIES.map((city) => ({ href: `/cities/${city.slug}`, label: `${city.name} jobs` })),
+      title: 'Browse by City',
+      links: [{ href: '/cities', label: 'All cities' }],
     },
   ]
 

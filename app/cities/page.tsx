@@ -4,9 +4,9 @@ import { PageHeader } from '@/components/page-header'
 import { getJobCounts } from '@/lib/jobs'
 
 export const metadata: Metadata = {
-  title: 'Structural Engineering Jobs by City',
+  title: 'Academic Positions and PhD Scholarships by City',
   description:
-    'Browse PhD scholarships in structural engineering by city, in Australia and around the world.',
+    'Browse academic positions and PhD scholarships in structural engineering by city, in Australia and around the world.',
   alternates: { canonical: '/cities' },
 }
 
@@ -16,11 +16,11 @@ export default async function CitiesPage() {
     <>
       <PageHeader
         eyebrow="Browse by city"
-        title="Structural engineering jobs by city"
-        description="Explore PhD scholarships in Australia's major engineering hubs and at universities worldwide."
+        title="Academic positions and PhD scholarships by city"
+        description="Explore academic positions and PhD scholarships in Australia's major engineering hubs and at universities worldwide."
         breadcrumbs={[{ label: 'Cities', href: '/cities' }]}
       />
-      <CityGrid counts={counts.byCity} />
+      <CityGrid counts={counts.byCity} positionsCounts={counts.byCityPositions} />
     </>
   )
 }
