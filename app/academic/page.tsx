@@ -12,7 +12,7 @@ export async function generateMetadata({
 }: {
   searchParams: SearchParams
 }): Promise<Metadata> {
-  const filters = parseFilters(await searchParams)
+  const filters = parseFilters(await searchParams, 'phd')
   const roleName = filters.role ? getRole(filters.role)?.name : undefined
 
   const title = roleName
@@ -31,7 +31,7 @@ export async function generateMetadata({
 }
 
 export default async function AcademicPage({ searchParams }: { searchParams: SearchParams }) {
-  const filters = parseFilters(await searchParams)
+  const filters = parseFilters(await searchParams, 'phd')
   if (!isKnownRole(filters.role)) notFound()
 
   // A PhD scholarship hunt starts with "who works on this?", so this site

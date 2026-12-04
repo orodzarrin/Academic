@@ -31,7 +31,7 @@ export default async function AcademicPositionsPage({
 }: {
   searchParams: SearchParams
 }) {
-  const filters = parseFilters(await searchParams)
+  const filters = parseFilters(await searchParams, 'position')
   const positions = await getAcademicPositions()
   const universities = [...new Map(positions.map((job) => [job.organisation, job.country ?? ''])).entries()]
     .map(([name, country]) => ({ name, country }))

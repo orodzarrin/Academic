@@ -15,6 +15,7 @@ import {
   countrySlug,
   getWorldCities,
   inferCountryForCity,
+  type RoleType,
 } from '@/lib/taxonomy'
 import type { JobFilters as Filters } from '@/lib/types'
 import { cn } from '@/lib/utils'
@@ -93,17 +94,23 @@ export function JobFilters({ action, filters, lockSector, lockCity, universities
 
   /*
    * On a page locked to one role type, the Role dropdown offers only that
-   * type's roles: /academic-positions is staff roles only, so the PhD
-   * Scholarship group must not appear there (PhD scholarships live in their
-   * own section). Everywhere else both groups stay, exactly as before.
+   * type's roles: /academic-positions is staff roles only and /academic is
+   * PhD scholarships only — the other group's roles would only ever return
+   * 0 results there. The lock is the page's role type when set, falling
+   * back to sector 'academic' (how /academic conveys its PhD lock).
+   * Everywhere else both groups stay, exactly as before.
    */
+  const lockedRoleType: RoleType | undefined =
+    filters.roleType ?? (filters.sector === 'academic' ? 'phd' : undefined)
   const roleGroups =
-    lockSector && filters.roleType === 'position'
+    lockSector && lockedRoleType === 'position'
       ? [{ label: 'Academic Position', roles: POSITION_ROLES }]
-      : [
-          { label: 'Academic Position', roles: POSITION_ROLES },
-          { label: 'PhD Scholarship', roles: ACADEMIC_ROLES },
-        ]
+      : lockSector && lockedRoleType === 'phd'
+        ? [{ label: 'PhD Scholarship', roles: ACADEMIC_ROLES }]
+        : [
+            { label: 'Academic Position', roles: POSITION_ROLES },
+            { label: 'PhD Scholarship', roles: ACADEMIC_ROLES },
+          ]
 
   return (
     <div>

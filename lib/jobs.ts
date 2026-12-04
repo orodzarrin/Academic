@@ -2,7 +2,7 @@ import dataset from '@/data/jobs.json'
 import directPhdDataset from '@/data/phd-scholarships-direct.json'
 import { SAMPLE_JOBS } from './data/sample-jobs'
 import { getAcademicPositions, POSITION_ROLE_SLUGS } from './academic-positions'
-import { ACADEMIC_ROLES, ALL_KNOWN_ROLES, CIVIL_SPECIALISMS, STATES, countrySlug, getWorldCity, inferCountryForCity, isKnownCountry as isKnownCountrySlug, isKnownWorldCity, type RoleType, type Sector, type StateCode } from './taxonomy'
+import { ACADEMIC_ROLES, ALL_KNOWN_ROLES, CIVIL_SPECIALISMS, POSITION_ROLES, STATES, countrySlug, getWorldCity, inferCountryForCity, isKnownCountry as isKnownCountrySlug, isKnownWorldCity, type RoleType, type Sector, type StateCode } from './taxonomy'
 import type { Job, JobFilters } from './types'
 
 /*
@@ -236,7 +236,7 @@ export function isKnownCity(slug?: string) {
 
 type RawSearchParams = Record<string, string | string[] | undefined>
 
-export function parseFilters(params: RawSearchParams): JobFilters {
+export function parseFilters(params: RawSearchParams, lockedRoleType?: RoleType): JobFilters {
   const get = (key: string) => {
     const value = params[key]
     return (Array.isArray(value) ? value[0] : value)?.trim() || undefined
@@ -257,21 +257,42 @@ export function parseFilters(params: RawSearchParams): JobFilters {
    * The `sector` param carries the role type: position = university staff
    * roles, phd = PhD scholarships, all = both. `academic` is the legacy
    * value the old single-option search bar sent — it still means PhD.
+   *
+   * A locked page (/academic is PhD, /academic-positions is staff roles)
+   * overrides the param: its role type is fixed, so a hand-edited URL
+   * cannot smuggle the other dataset in through ?sector=.
    */
   const roleType: RoleType | undefined =
-    sector === 'position'
+    lockedRoleType ??
+    (sector === 'position'
       ? 'position'
       : sector === 'phd' || sector === 'academic'
         ? 'phd'
         : sector === 'all'
           ? 'all'
-          : undefined
+          : undefined)
+
+  /*
+   * On a locked page, a `role` value from the other dataset (an old
+   * bookmark, or a hand-edited URL — e.g. /academic?role=lecturer or
+   * /academic-positions?role=phd-scholarship) belongs nowhere on the page:
+   * drop it and show all roles for that page instead of an empty list
+   * with no matching option visible in the dropdown.
+   */
+  const rawRole = get('role')
+  const allowedRoles =
+    lockedRoleType === 'phd'
+      ? ACADEMIC_ROLES
+      : lockedRoleType === 'position'
+        ? POSITION_ROLES
+        : ALL_KNOWN_ROLES
+  const role = rawRole && allowedRoles.some((entry) => entry.slug === rawRole) ? rawRole : undefined
 
   return {
     q: get('q')?.slice(0, 100),
     sector: sector === 'academic' ? sector : undefined,
     roleType,
-    role: get('role'),
+    role,
     country: resolvedCountry,
     city,
     university: get('university')?.slice(0, 120),
