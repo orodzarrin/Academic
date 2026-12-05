@@ -1,259 +1,58 @@
 {
- "added": [
-  "phd-queens-permafrost-ice",
-  "phd-queens-lake-ice",
-  "phd-queens-critical-minerals",
-  "phd-imperial-zero-emissions-concrete",
-  "phd-imperial-densified-wood",
-  "phd-imperial-heritage-masonry",
-  "phd-imperial-admixtures",
-  "direct-waterloo-drone-vision-phd",
-  "direct-waterloo-slope-failure-phd",
-  "direct-waterloo-indoor-air-phd"
- ],
- "checked": 112,
+ "refreshedAt": "2026-12-05T01:36:59.146Z",
+ "refreshedAtSydney": "5 Dec 2026, 12:36 pm",
+ "checked": 92,
  "kept": 92,
+ "prunedCount": 0,
+ "pruned": [],
  "needsCheck": [
   {
-   "applyUrl": "https://www.ucl.ac.uk/study/sites/study/files/2026-10/UELA27-28%20Project%20catalogue%20%28Collab%20projects%20only%29.pdf",
-   "file": "data/jobs.json",
    "id": "phd-18c6a8ac",
-   "reason": "HTTP 403 — page could not be reached"
+   "file": "data/jobs.json",
+   "reason": "HTTP 403 — page could not be reached",
+   "applyUrl": "https://www.ucl.ac.uk/study/sites/study/files/2026-10/UELA27-28%20Project%20catalogue%20%28Collab%20projects%20only%29.pdf"
   },
   {
-   "applyUrl": "https://www.ucl.ac.uk/study/sites/study/files/2026-10/UELA27-28%20Project%20catalogue%20%28Collab%20projects%20only%29.pdf",
-   "file": "data/jobs.json",
    "id": "phd-1d21bc8b",
-   "reason": "HTTP 403 — page could not be reached"
+   "file": "data/jobs.json",
+   "reason": "HTTP 403 — page could not be reached",
+   "applyUrl": "https://www.ucl.ac.uk/study/sites/study/files/2026-10/UELA27-28%20Project%20catalogue%20%28Collab%20projects%20only%29.pdf"
   },
   {
-   "applyUrl": "https://www.ucl.ac.uk/study/sites/study/files/2026-10/UELA27-28%20Project%20catalogue%20%28Collab%20projects%20only%29.pdf",
-   "file": "data/jobs.json",
    "id": "phd-15b0620c",
-   "reason": "SocketError: other side closed"
+   "file": "data/jobs.json",
+   "reason": "HTTP 403 — page could not be reached",
+   "applyUrl": "https://www.ucl.ac.uk/study/sites/study/files/2026-10/UELA27-28%20Project%20catalogue%20%28Collab%20projects%20only%29.pdf"
   },
   {
-   "applyUrl": "https://www.ucl.ac.uk/study/sites/study/files/2026-10/UELA27-28%20Project%20catalogue%20%28Collab%20projects%20only%29.pdf",
-   "file": "data/jobs.json",
    "id": "phd-67573b24",
-   "reason": "HTTP 403 — page could not be reached"
+   "file": "data/jobs.json",
+   "reason": "HTTP 403 — page could not be reached",
+   "applyUrl": "https://www.ucl.ac.uk/study/sites/study/files/2026-10/UELA27-28%20Project%20catalogue%20%28Collab%20projects%20only%29.pdf"
   },
   {
-   "applyUrl": "https://www.southampton.ac.uk/study/postgraduate-research/projects/ai-driven-durability-design-of-sustainable-concrete-for-marine",
-   "file": "data/jobs.json",
    "id": "phd-2af0f83c",
-   "reason": "HTTP 403 — page could not be reached"
+   "file": "data/jobs.json",
+   "reason": "HTTP 403 — page could not be reached",
+   "applyUrl": "https://www.southampton.ac.uk/study/postgraduate-research/projects/ai-driven-durability-design-of-sustainable-concrete-for-marine"
   },
   {
-   "applyUrl": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply",
-   "file": "data/jobs.json",
    "id": "phd-5b5ef756",
-   "reason": "HTTP 403 — page could not be reached"
+   "file": "data/jobs.json",
+   "reason": "HTTP 403 — page could not be reached",
+   "applyUrl": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply"
   },
   {
-   "applyUrl": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/civil-and-environmental-engineering",
-   "file": "data/jobs.json",
    "id": "phd-f5f95aa4",
-   "reason": "SocketError: other side closed"
+   "file": "data/jobs.json",
+   "reason": "HTTP 403 — page could not be reached",
+   "applyUrl": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/civil-and-environmental-engineering"
   },
   {
-   "applyUrl": "https://cee.engin.umich.edu/graduate-studies/admissions-information/",
-   "file": "data/jobs.json",
    "id": "phd-f49cb14b",
-   "reason": "HTTP 403 — page could not be reached"
-  },
-  {
-   "applyUrl": "https://www.monash.edu/engineering/qianbingzhang",
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-monash-phd-dtwin-01",
-   "reason": "HTTP 403 — page could not be reached"
-  },
-  {
-   "applyUrl": "https://www.monash.edu/engineering/qianbingzhang",
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-monash-phd-dtwin-02",
-   "reason": "HTTP 403 — page could not be reached"
-  }
- ],
- "pruned": [
-  {
-   "applyUrl": "https://www.nottingham.ac.uk/engineering/pg-research/grain-interface.aspx",
    "file": "data/jobs.json",
-   "id": "phd-df41b367",
-   "reason": "posting gone (HTTP 404)"
-  },
-  {
-   "file": "data/jobs.json",
-   "id": "phd-c72ca9f1",
-   "reason": "closing date 2026-12-02 passed"
-  },
-  {
-   "file": "data/jobs.json",
-   "id": "phd-bfbd647b",
-   "reason": "closing date 2026-12-01 passed"
-  },
-  {
-   "file": "data/jobs.json",
-   "id": "phd-6a8d2a1e",
-   "reason": "closing date 2026-12-01 passed"
-  },
-  {
-   "file": "data/jobs.json",
-   "id": "phd-80b96340",
-   "reason": "closing date 2026-12-01 passed"
-  },
-  {
-   "file": "data/jobs.json",
-   "id": "phd-6bad0852",
-   "reason": "closing date 2026-12-01 passed"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-cam-alloy-phd",
-   "reason": "closing date 2026-12-01 passed"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-cam-bond-phd",
-   "reason": "closing date 2026-12-01 passed"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-upc-doctoral-grants",
-   "reason": "closing date 2026-11-24 passed"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-upc-fpu-2026",
-   "reason": "closing date 2026-11-20 passed"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-galway-phd-physai-01",
-   "reason": "closing date 2026-11-30 passed"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-uq-lect-struct-r70515",
-   "reason": "closing date 2026-11-25 passed"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-qut-postdoc-smartwater-26575",
-   "reason": "closing date 2026-11-19 passed"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-ucd-postdoc-satellite-01",
-   "reason": "closing date 2026-11-25 passed"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-ucc-postdoc-tunnels-01",
-   "reason": "closing date 2026-11-20 passed"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-imp-geo-ap",
-   "reason": "closing date 2026-12-01 passed"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-imp-geo-app",
-   "reason": "closing date 2026-12-01 passed"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-sheff-seismic-ra",
-   "reason": "closing date 2026-11-26 passed"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-leeds-energy-geo",
-   "reason": "closing date 2026-11-19 passed"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-rwth-asphalt-fatigue-v658",
-   "reason": "closing date 2026-11-28 passed"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-rwth-railway-superstructure-v657",
-   "reason": "closing date 2026-11-22 passed"
-  },
-  {
-   "applyUrl": "https://www.uni-hannover.de/jobs/id/8785",
-   "file": "data/academic-positions.json",
-   "id": "direct-luh-water-management-8785",
-   "reason": "posting gone (HTTP 404)"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-polimi-research-contract-dabc6",
-   "reason": "closing date 2026-12-03 passed"
-  }
- ],
- "prunedCount": 23,
- "refreshedAt": "2026-12-04T02:40:16Z",
- "refreshedAtSydney": "4 Dec 2026, 1:40 pm",
- "removed": [
-  {
-   "file": "data/jobs.json",
-   "id": "phd-6d3503fd",
-   "reason": "Adelaide scholarships page redirects to generic landing; no standalone posting page verifiable"
-  },
-  {
-   "file": "data/jobs.json",
-   "id": "phd-d9f722fd",
-   "reason": "Adelaide scholarships page redirects to generic landing; no standalone posting page verifiable"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-adelaide-phd-shm-01",
-   "reason": "duplicate of jobs.json Adelaide entry; no verifiable posting page"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-adelaide-phd-shm-02",
-   "reason": "duplicate of jobs.json Adelaide entry; no verifiable posting page"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-sheff-ai-opt-phd",
-   "reason": "duplicate of jobs.json phd-48b1aff9"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-unsw-phd-dams-01",
-   "reason": "duplicate of jobs.json phd-0c15b6b1"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-utoronto-digital-timber-phd",
-   "reason": "duplicate of jobs.json phd-abd4da56"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-monash-phd-dtwin-01",
-   "reason": "no Monash-hosted posting page; details only from a social-media flyer, unverified"
-  },
-  {
-   "file": "data/phd-scholarships-direct.json",
-   "id": "direct-monash-phd-dtwin-02",
-   "reason": "no Monash-hosted posting page; details only from a social-media flyer, unverified"
-  }
- ],
- "restored": [
-  {
-   "file": "data/jobs.json",
-   "id": "phd-6a8d2a1e",
-   "reason": "UIUC page states no deadline; inventory closing date was unconfirmed"
-  },
-  {
-   "file": "data/academic-positions.json",
-   "id": "direct-rwth-railway-superstructure-v657",
-   "reason": "posting URL returns HTTP 200 live; no closing date on the page"
+   "reason": "HTTP 403 — page could not be reached",
+   "applyUrl": "https://cee.engin.umich.edu/graduate-studies/admissions-information/"
   }
  ]
 }
