@@ -1,11 +1,17 @@
 {
- "refreshedAt": "2026-12-06T00:49:13.168Z",
- "refreshedAtSydney": "6 Dec 2026, 11:49 am",
+ "refreshedAt": "2026-12-07T01:02:21.280Z",
+ "refreshedAtSydney": "7 Dec 2026, 12:02 pm",
  "checked": 92,
  "kept": 92,
  "prunedCount": 0,
  "pruned": [],
  "needsCheck": [
+  {
+   "id": "phd-eb7dbfda",
+   "file": "data/jobs.json",
+   "reason": "HTTP 403 — page could not be reached",
+   "applyUrl": "https://acg.uwa.edu.au/careers/"
+  },
   {
    "id": "phd-18c6a8ac",
    "file": "data/jobs.json",
@@ -53,6 +59,12 @@
    "file": "data/jobs.json",
    "reason": "HTTP 403 — page could not be reached",
    "applyUrl": "https://cee.engin.umich.edu/graduate-studies/admissions-information/"
+  },
+  {
+   "id": "direct-mit-cee-assistant",
+   "file": "data/academic-positions.json",
+   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: faculty-searches.mit.edu:443, timeout: 10000ms)",
+   "applyUrl": "https://faculty-searches.mit.edu/cee/"
   }
  ]
 }
