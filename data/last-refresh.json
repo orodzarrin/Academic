@@ -1,17 +1,18 @@
 {
- "refreshedAt": "2026-12-07T01:02:21.280Z",
- "refreshedAtSydney": "7 Dec 2026, 12:02 pm",
+ "refreshedAt": "2026-12-08T06:23:18.131Z",
+ "refreshedAtSydney": "8 Dec 2026, 5:23 pm",
  "checked": 92,
- "kept": 92,
- "prunedCount": 0,
- "pruned": [],
- "needsCheck": [
+ "kept": 91,
+ "prunedCount": 1,
+ "pruned": [
   {
-   "id": "phd-eb7dbfda",
-   "file": "data/jobs.json",
-   "reason": "HTTP 403 — page could not be reached",
-   "applyUrl": "https://acg.uwa.edu.au/careers/"
-  },
+   "id": "direct-rwth-railway-superstructure-v657",
+   "file": "data/academic-positions.json",
+   "reason": "posting gone (HTTP 404)",
+   "applyUrl": "https://www.rwth-aachen.de/cms/root/wir/karriere/rwth-jobportal/~kbag/details/?file=V000011657"
+  }
+ ],
+ "needsCheck": [
   {
    "id": "phd-18c6a8ac",
    "file": "data/jobs.json",
@@ -59,12 +60,6 @@
    "file": "data/jobs.json",
    "reason": "HTTP 403 — page could not be reached",
    "applyUrl": "https://cee.engin.umich.edu/graduate-studies/admissions-information/"
-  },
-  {
-   "id": "direct-mit-cee-assistant",
-   "file": "data/academic-positions.json",
-   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: faculty-searches.mit.edu:443, timeout: 10000ms)",
-   "applyUrl": "https://faculty-searches.mit.edu/cee/"
   }
  ]
 }

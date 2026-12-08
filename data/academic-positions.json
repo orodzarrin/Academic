@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:02:21.280Z",
+ "generatedAt": "2026-12-08T06:23:18.131Z",
  "jobs": [
   {
    "applyUrl": "https://faculty-searches.mit.edu/cee/",
@@ -349,39 +349,6 @@
     "infrastructure"
    ],
    "title": "Research Contract in Geomatics (2026_CDR_DABC_5)",
-   "visaSponsorship": false,
-   "workArrangement": "onsite"
-  },
-  {
-   "applyUrl": "https://www.rwth-aachen.de/cms/root/wir/karriere/rwth-jobportal/~kbag/details/?file=V000011657",
-   "city": "aachen",
-   "country": "Germany",
-   "description": "Research assistant position in railway superstructure at RWTH Aachen's new Chair of Railway Superstructure (starting 1 Jan 2027), researching the behaviour and condition development of track superstructure systems and their technical and economic development under real operating, environmental and maintenance conditions. Focus areas are system behaviour, condition and degradation, and maintenance and intervention engineering, with work on real measurement, operating and maintenance data and the candidate's own PhD project.",
-   "employmentType": "full-time",
-   "featured": false,
-   "id": "direct-rwth-railway-superstructure-v657",
-   "location": "Aachen, Germany",
-   "organisation": "RWTH Aachen University",
-   "postedAt": "2026-11-19",
-   "requirements": [
-    "University degree (Master or comparable, good/very good) in civil, mechanical or transport engineering or comparable engineering field",
-    "Strong interest in railway superstructure and scientific investigation of real infrastructure systems; excellent German and good English, written and spoken",
-    "Strong analytical and technical thinking; willingness to work independently and interdisciplinarily"
-   ],
-   "responsibilities": [],
-   "roleSlug": "research-fellow",
-   "salaryPeriod": "year",
-   "sector": "academic",
-   "slug": "research-assistant-railway-superstructure-rwth-aachen-v657",
-   "source": "direct",
-   "summary": "Research assistant in the new Chair of Railway Superstructure at RWTH Aachen (starting 1 January 2027), researching the behaviour and condition development of railway track systems and the optimisation of maintenance and renewal; PhD possible, 5 years, EG 13 TV-L, full-time.",
-   "tags": [
-    "railway",
-    "track",
-    "infrastructure",
-    "transport"
-   ],
-   "title": "Wissenschaftliche/r Mitarbeiter/in (w/m/d) im Forschungsbereich Eisenbahnoberbau",
    "visaSponsorship": false,
    "workArrangement": "onsite"
   }
