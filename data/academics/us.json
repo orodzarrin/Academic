@@ -120,7 +120,7 @@
       "sourceUrl": "https://cee.illinois.edu/directory/profile/asychter"
     },
     {
-      "email": null,
+      "email": "anne_becker@hms.harvard.edu",
       "field": "psychology",
       "id": "med-anne-becker-harvard",
       "name": "Anne Becker",
@@ -133,7 +133,7 @@
       "universitySlug": "harvard"
     },
     {
-      "email": null,
+      "email": "torralba@mit.edu",
       "field": "artificial-intelligence",
       "id": "cs-antonio-torralba-mit",
       "name": "Antonio Torralba",
@@ -354,7 +354,7 @@
       "sourceUrl": "https://cee.illinois.edu/directory/profile/ejcha"
     },
     {
-      "email": null,
+      "email": "feifeili@cs.stanford.edu",
       "field": "artificial-intelligence",
       "id": "cs-fei-fei-li-stanford",
       "name": "Fei-Fei Li",
@@ -492,7 +492,7 @@
       "state": "California",
       "field": "risk",
       "researchFocus": "Probabilistic tools to quantify and manage disaster risk and resilience, including earthquake ground-motion characterisation and post-disaster recovery.",
-      "email": null,
+      "email": "bakerjw@stanford.edu",
       "profileUrl": "https://cee.stanford.edu/people/jack-baker",
       "sourceUrl": "https://cee.stanford.edu/people/jack-baker"
     },
@@ -648,7 +648,7 @@
       "state": "Georgia",
       "field": "structural",
       "researchFocus": "Structures under extreme and high-rate loading — blast, shock and impact — including mass timber, ultra-high-performance concrete and connection residual capacity.",
-      "email": null,
+      "email": "lauren.stewart@ce.gatech.edu",
       "profileUrl": "https://ce.gatech.edu/directory/person/lauren-stewart",
       "sourceUrl": "https://ce.gatech.edu/directory/person/lauren-stewart"
     },
@@ -731,7 +731,7 @@
       "sourceUrl": "https://cee.illinois.edu/directory/profile/mhgarcia"
     },
     {
-      "email": null,
+      "email": "cutkosky@stanford.edu",
       "field": "mechanical-design",
       "id": "mech-mark-cutkosky-stanford",
       "name": "Mark Cutkosky",
@@ -843,7 +843,7 @@
       "state": "Illinois",
       "field": "risk",
       "researchFocus": "Reliability and risk analysis, probabilistic capacity models and the resilience of infrastructure systems to natural hazards.",
-      "email": null,
+      "email": "gardoni@illinois.edu",
       "profileUrl": "https://cee.illinois.edu/directory/profile/gardoni",
       "sourceUrl": "https://structures.cee.illinois.edu/directory/"
     },

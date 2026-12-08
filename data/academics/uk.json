@@ -3,7 +3,7 @@
   "verifiedAt": "2026-11-03",
   "people": [
     {
-      "email": null,
+      "email": "andreas.vlachos@cst.cam.ac.uk",
       "field": "artificial-intelligence",
       "id": "cs-andreas-vlachos-cambridge",
       "name": "Andreas Vlachos",
@@ -16,7 +16,7 @@
       "universitySlug": "cambridge"
     },
     {
-      "email": null,
+      "email": "cema2@cam.ac.uk",
       "field": "clinical-medicine",
       "id": "med-catherine-aiken-cambridge",
       "name": "Catherine Aiken",
@@ -43,7 +43,7 @@
       "universitySlug": "imperial"
     },
     {
-      "email": null,
+      "email": "dc@eng.cam.ac.uk",
       "field": "dynamics-vibration",
       "id": "mech-david-cebon-cambridge",
       "name": "David Cebon",
@@ -134,7 +134,7 @@
       "sourceUrl": "https://sheffield.ac.uk/mac/people/civil-academic-staff"
     },
     {
-      "email": null,
+      "email": "ja344@medschl.cam.ac.uk",
       "field": "clinical-medicine",
       "id": "med-jean-abraham-cambridge",
       "name": "Jean Abraham",
@@ -265,7 +265,7 @@
       "universitySlug": "imperial"
     },
     {
-      "email": null,
+      "email": "r.chambers@ucl.ac.uk",
       "field": "clinical-medicine",
       "id": "med-rachel-chambers-ucl",
       "name": "Rachel Chambers",
@@ -278,7 +278,7 @@
       "universitySlug": "ucl"
     },
     {
-      "email": null,
+      "email": "sadie.creese@cs.ox.ac.uk",
       "field": "cybersecurity",
       "id": "cs-sadie-creese-oxford",
       "name": "Sadie Creese",
@@ -291,7 +291,7 @@
       "universitySlug": "oxford"
     },
     {
-      "email": null,
+      "email": "s.janes@ucl.ac.uk",
       "field": "clinical-medicine",
       "id": "med-sam-janes-ucl",
       "name": "Sam Janes",

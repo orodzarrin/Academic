@@ -24,7 +24,7 @@
       "state": "Bavaria",
       "field": "risk",
       "researchFocus": "Risk and reliability analysis of engineering systems and natural hazards, probabilistic modelling, stochastic simulation and risk-informed decisions.",
-      "email": null,
+      "email": "straub@tum.de",
       "profileUrl": "https://www.cee.ed.tum.de/en/cee/about-us/professorships/",
       "sourceUrl": "https://www.cee.ed.tum.de/en/cee/about-us/professorships/"
     },
@@ -37,7 +37,7 @@
       "state": "Baden-Württemberg",
       "field": "construction",
       "researchFocus": "Cementitious materials and concrete construction, material testing and durability, modelling and simulation, natural building materials.",
-      "email": null,
+      "email": "frank.dehn@kit.edu",
       "profileUrl": "https://www.imb.kit.edu/bt/196_211.php",
       "sourceUrl": "https://www.imb.kit.edu/bt/196_211.php"
     },
@@ -89,7 +89,7 @@
       "state": "Bavaria",
       "field": "structural",
       "researchFocus": "Design models for concrete, bridge and tunnel structures, construction in existing structures, strengthening, and special load cases such as fire and earthquake.",
-      "email": null,
+      "email": "oliver.fischer@tum.de",
       "profileUrl": "https://www.cee.ed.tum.de/en/cee/about-us/professorships/",
       "sourceUrl": "https://www.cee.ed.tum.de/en/cee/about-us/professorships/"
     },
@@ -102,7 +102,7 @@
       "state": "Bavaria",
       "field": "computational",
       "researchFocus": "Computational mechanics for static and dynamic analysis, fluid-structure interaction, multi-physics simulation and shape optimisation.",
-      "email": null,
+      "email": "wuechner@tum.de",
       "profileUrl": "https://www.cee.ed.tum.de/en/cee/about-us/professorships/",
       "sourceUrl": "https://www.cee.ed.tum.de/en/cee/about-us/professorships/"
     },
@@ -120,7 +120,7 @@
       "sourceUrl": "https://www.imb.rwth-aachen.de/cms/imb/das-institut/~bcroti/team/?lidx=1"
     },
     {
-      "email": null,
+      "email": "polifke@tum.de",
       "field": "thermofluids",
       "id": "mech-wolfgang-polifke-tu-munich",
       "name": "Wolfgang Polifke",

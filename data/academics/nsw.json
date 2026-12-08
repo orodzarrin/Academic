@@ -22,7 +22,7 @@
       "universitySlug": "unsw",
       "field": "geotechnical",
       "researchFocus": "How infrastructure such as tailings storages, foundations, tunnels and railways interacts with the ground, through constitutive and physical modelling. Translates unsaturated soil mechanics into design tools for mining and slope stability.",
-      "email": null,
+      "email": "a.russell@unsw.edu.au",
       "profileUrl": "https://www.unsw.edu.au/staff/adrian-russell",
       "sourceUrl": "https://www.unsw.edu.au/staff/adrian-russell"
     },
@@ -34,7 +34,7 @@
       "universitySlug": "wollongong",
       "field": "structural",
       "researchFocus": "Structural response to blast and impact loading, and protective design of buildings against explosive and vehicle-borne threats.",
-      "email": null,
+      "email": "alex_remennikov@uow.edu.au",
       "profileUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/",
       "sourceUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/"
     },
@@ -58,7 +58,7 @@
       "universitySlug": "sydney",
       "field": "structural",
       "researchFocus": "Structural analysis and design of high-performance and fibre-reinforced concrete structures, contributing to Australian standard provisions for steel fibre reinforced concrete.",
-      "email": null,
+      "email": "ali.amin@sydney.edu.au",
       "profileUrl": "https://profiles.sydney.edu.au/groups/177742/experts",
       "sourceUrl": "https://profiles.sydney.edu.au/groups/177742/experts"
     },
@@ -70,7 +70,7 @@
       "universitySlug": "sydney",
       "field": "structural",
       "researchFocus": "Leads the Smart Materials and Sustainable Structures group, designing multifunctional circular materials from composite wastes and industrial by-products, plus structural health monitoring and additive manufacturing.",
-      "email": null,
+      "email": "ali.hadigheh@sydney.edu.au",
       "profileUrl": "https://profiles.sydney.edu.au/ali.hadigheh",
       "sourceUrl": "https://profiles.sydney.edu.au/ali.hadigheh"
     },
@@ -82,7 +82,7 @@
       "universitySlug": "sydney",
       "field": "transport",
       "researchFocus": "Public transport network design, optimisation and operations within the Transport Engineering group, applying mathematical and systems engineering to transit systems.",
-      "email": null,
+      "email": "andres.fielbaum@sydney.edu.au",
       "profileUrl": "https://profiles.sydney.edu.au/andres.fielbaum",
       "sourceUrl": "https://profiles.sydney.edu.au/andres.fielbaum"
     },
@@ -166,7 +166,7 @@
       "universitySlug": "sydney",
       "field": "structural",
       "researchFocus": "Structural engineering meets AI: computer vision and large language models for crack detection, post-disaster damage assessment and construction safety, plus machine-learning frameworks for low-carbon concrete design.",
-      "email": null,
+      "email": "daniel.diasdacosta@sydney.edu.au",
       "profileUrl": "https://profiles.sydney.edu.au/daniel.diasdacosta",
       "sourceUrl": "https://profiles.sydney.edu.au/groups/177742/experts"
     },
@@ -178,7 +178,7 @@
       "universitySlug": "sydney",
       "field": "geotechnical",
       "researchFocus": "Soil mechanics and the pre-failure behaviour of geomaterials, with long-standing interests in granular mechanics and marine geoscience. Active in international geotechnical testing committees.",
-      "email": null,
+      "email": "david.airey@sydney.edu.au",
       "profileUrl": "https://profiles.sydney.edu.au/groups/177742/experts",
       "sourceUrl": "https://profiles.sydney.edu.au/groups/177742/experts"
     },
@@ -202,7 +202,7 @@
       "universitySlug": "unsw",
       "field": "water",
       "researchFocus": "Hydroclimatology, climate change impact assessment and water resources planning, developing methods that let industry and governments plan water infrastructure under uncertainty.",
-      "email": null,
+      "email": "f.johnson@unsw.edu.au",
       "profileUrl": "https://www.unsw.edu.au/research/wrc/about-us",
       "sourceUrl": "https://www.unsw.edu.au/research/wrc/about-us"
     },
@@ -239,7 +239,7 @@
       "universitySlug": "wollongong",
       "field": "water",
       "researchFocus": "Environmental biotechnology and water engineering, covering sewer corrosion and odour control, biofilms and microbial processes in water systems.",
-      "email": null,
+      "email": "gjiang@uow.edu.au",
       "profileUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/",
       "sourceUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/"
     },
@@ -287,7 +287,7 @@
       "universitySlug": "wollongong",
       "field": "geotechnical",
       "researchFocus": "Unsaturated soils, ground improvement, and the stability of mine spoil and tailings materials.",
-      "email": null,
+      "email": "vinod_jayan_sylaja@uow.edu.au",
       "profileUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/",
       "sourceUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/"
     },
@@ -359,7 +359,7 @@
       "universitySlug": "unsw",
       "field": "geotechnical",
       "researchFocus": "Rock mass strength and deformation prediction for the design of foundations, tunnels, slopes and dams, plus spillway erosion and piping behaviour in embankment dams.",
-      "email": null,
+      "email": "k.douglas@unsw.edu.au",
       "profileUrl": "https://www.unsw.edu.au/staff/kurt-douglas",
       "sourceUrl": "https://www.unsw.edu.au/staff/kurt-douglas"
     },
@@ -376,7 +376,7 @@
       "sourceUrl": "https://profiles.sydney.edu.au/luming.shen"
     },
     {
-      "email": null,
+      "email": "maree.teesson@sydney.edu.au",
       "field": "psychology",
       "id": "med-maree-teesson-sydney",
       "name": "Maree Teesson",
@@ -431,7 +431,7 @@
       "universitySlug": "wollongong",
       "field": "water",
       "researchFocus": "Water and wastewater treatment, water quality and low-cost treatment processes for urban and industrial water systems.",
-      "email": null,
+      "email": "siva@uow.edu.au",
       "profileUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/",
       "sourceUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/"
     },
@@ -443,7 +443,7 @@
       "universitySlug": "unsw",
       "field": "geotechnical",
       "researchFocus": "Mechanics of granular and multiphase porous media, computational geomechanics and unsaturated soil mechanics, applied to foundations, dams and energy geostructures. Directs the ARC Research Hub for Resilient and Intelligent Infrastructure Systems.",
-      "email": null,
+      "email": "n.khalili@unsw.edu.au",
       "profileUrl": "https://www.unsw.edu.au/staff/nasser-khalili",
       "sourceUrl": "https://www.unsw.edu.au/staff/nasser-khalili"
     },
@@ -455,7 +455,7 @@
       "universitySlug": "wollongong",
       "field": "structural",
       "researchFocus": "Reinforced concrete and fibre-reinforced polymer reinforcement, concrete-filled steel tubes and the behaviour of composite structural members.",
-      "email": null,
+      "email": "neaz_sheikh@uow.edu.au",
       "profileUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/",
       "sourceUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/"
     },
@@ -508,7 +508,7 @@
       "sourceUrl": "https://www.newcastle.edu.au/school/engineering/people"
     },
     {
-      "email": null,
+      "email": "s.kook@unsw.edu.au",
       "field": "thermofluids",
       "id": "mech-shawn-kook-unsw",
       "name": "Shawn Kook",
@@ -527,7 +527,7 @@
       "universitySlug": "wollongong",
       "field": "water",
       "researchFocus": "Environmental hydraulics, hydraulic modelling of open-channel and coastal-zone flows, and mixing and transport processes in water bodies.",
-      "email": null,
+      "email": "shuqing@uow.edu.au",
       "profileUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/",
       "sourceUrl": "https://www.uow.edu.au/engineering-information-sciences/school-of-engineering/our-people/"
     },
@@ -539,7 +539,7 @@
       "universitySlug": "unsw",
       "field": "transport",
       "researchFocus": "Travel behaviour, activity-based travel demand modelling and integrated land-use/transport models, including how new mobility technologies and social media data reshape city planning. Member of rCITI.",
-      "email": null,
+      "email": "rashidi@unsw.edu.au",
       "profileUrl": "https://www.unsw.edu.au/staff/taha-hossein-rashidi",
       "sourceUrl": "https://www.unsw.edu.au/staff/taha-hossein-rashidi"
     },
@@ -563,7 +563,7 @@
       "universitySlug": "unsw",
       "field": "structural",
       "researchFocus": "Leads the Intelligent Concrete and Infrastructure Materials group, developing multifunctional concrete with self-sensing, self-healing and energy harvesting or storage capabilities using nanomaterials.",
-      "email": null,
+      "email": "wengui.li@unsw.edu.au",
       "profileUrl": "https://www.unsw.edu.au/staff/wengui-li",
       "sourceUrl": "https://www.unsw.edu.au/staff/wengui-li"
     }

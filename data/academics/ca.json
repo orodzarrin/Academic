@@ -68,7 +68,7 @@
       "universitySlug": "toronto"
     },
     {
-      "email": null,
+      "email": "delara@cs.toronto.edu",
       "field": "distributed-systems",
       "id": "cs-eyal-de-lara-toronto",
       "name": "Eyal de Lara",
@@ -120,7 +120,7 @@
       "sourceUrl": "https://civmin.utoronto.ca/home/about-us/directory/professors/oh-sung-kwon/"
     },
     {
-      "email": null,
+      "email": "urtasun@cs.toronto.edu",
       "field": "artificial-intelligence",
       "id": "cs-raquel-urtasun-toronto",
       "name": "Raquel Urtasun",
