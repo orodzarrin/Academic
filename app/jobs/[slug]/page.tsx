@@ -40,6 +40,42 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 }
 
 /**
+ * ISO 3166-1 alpha-2 codes for the countries listings come from. Google asks
+ * for the code on JobPosting addresses; a country the map does not know falls
+ * back to its name rather than to a wrong code.
+ */
+const COUNTRY_CODES: Record<string, string> = {
+  Australia: 'AU',
+  Austria: 'AT',
+  Belgium: 'BE',
+  Canada: 'CA',
+  China: 'CN',
+  Denmark: 'DK',
+  Finland: 'FI',
+  France: 'FR',
+  Germany: 'DE',
+  'Hong Kong': 'HK',
+  India: 'IN',
+  Ireland: 'IE',
+  Italy: 'IT',
+  Japan: 'JP',
+  Netherlands: 'NL',
+  'New Zealand': 'NZ',
+  Norway: 'NO',
+  Oman: 'OM',
+  Portugal: 'PT',
+  'Saudi Arabia': 'SA',
+  Singapore: 'SG',
+  'South Korea': 'KR',
+  Spain: 'ES',
+  Sweden: 'SE',
+  Switzerland: 'CH',
+  'United Arab Emirates': 'AE',
+  'United Kingdom': 'GB',
+  'United States': 'US',
+}
+
+/**
  * Only real vacancies are marked up. Demo listings carry invented details, and
  * publishing JobPosting markup for them is what search engines treat as spam.
  */
@@ -51,6 +87,10 @@ function jobPostingJsonLd(job: Job) {
 
   const city = getCity(job.city)?.name ?? job.location.split(',')[0].trim()
   const hasSalary = Boolean(job.salaryMin || job.salaryMax)
+  // Legacy records without a country are Australian; the address country is
+  // the job's own country, never a hard-coded one.
+  const countryName = job.country ?? 'Australia'
+  const countryCode = COUNTRY_CODES[countryName] ?? countryName
 
   return {
     '@context': 'https://schema.org',
@@ -59,7 +99,9 @@ function jobPostingJsonLd(job: Job) {
     description: `<p>${job.description.replace(/\n+/g, ' ')}</p>`,
     identifier: { '@type': 'PropertyValue', name: job.organisation, value: job.id },
     datePosted: job.postedAt,
-    ...(job.closingDate ? { validThrough: `${job.closingDate}T23:59:59+11:00` } : {}),
+    // Date only: the closing date carries no timezone, and inventing one
+    // (e.g. a Sydney offset for a German job) would be wrong.
+    ...(job.closingDate ? { validThrough: job.closingDate } : {}),
     employmentType:
       job.employmentType === 'full-time'
         ? 'FULL_TIME'
@@ -75,12 +117,12 @@ function jobPostingJsonLd(job: Job) {
         '@type': 'PostalAddress',
         addressLocality: city,
         addressRegion: job.state,
-        addressCountry: 'AU',
+        addressCountry: countryCode,
       },
     },
     ...(job.workArrangement === 'remote' && {
       jobLocationType: 'TELECOMMUTE',
-      applicantLocationRequirements: { '@type': 'Country', name: 'Australia' },
+      applicantLocationRequirements: { '@type': 'Country', name: countryName },
     }),
     ...(hasSalary && {
       baseSalary: {

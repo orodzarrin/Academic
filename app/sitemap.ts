@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next'
+import { GUIDES, GUIDES_PUBLISHED } from '@/data/guides'
 import { SITE_URL } from '@/lib/format'
 import { DATA_UPDATED_AT, getAllJobSlugs } from '@/lib/jobs'
 import { ALL_ROLES, CITIES } from '@/lib/taxonomy'
@@ -16,6 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/supervisors',
     '/universities',
     '/cities',
+    '/guides',
     '/post-a-job',
     '/privacy',
     '/terms',
@@ -26,8 +28,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: path === '' ? 1 : 0.9,
   }))
 
+  const guideLastModified = new Date(`${GUIDES_PUBLISHED}T00:00:00Z`)
+
   return [
     ...staticPages,
+    ...GUIDES.map((guide) => ({
+      url: `${SITE_URL}/guides/${guide.slug}`,
+      lastModified: guideLastModified,
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
     ...ALL_ROLES.map((role) => ({
       url: `${SITE_URL}/${role.sector}?role=${role.slug}`,
       lastModified,

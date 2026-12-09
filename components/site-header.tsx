@@ -12,7 +12,7 @@ import { Logo } from '@/components/logo'
 import { cn } from '@/lib/utils'
 
 /*
- * The top nav holds the five academic destinations, in section order,
+ * The top nav holds the six academic destinations, in section order,
  * with Browse by City last.
  */
 const NAV_ITEMS = [
@@ -20,6 +20,7 @@ const NAV_ITEMS = [
   { href: '/academic', label: 'PhD Scholarships' },
   { href: '/universities', label: 'Universities Worldwide' },
   { href: '/supervisors', label: 'Find a Supervisor' },
+  { href: '/guides', label: 'Guides' },
   { href: '/cities', label: 'Browse by City' },
 ]
 
@@ -75,7 +76,7 @@ export function SiteHeader() {
         <Logo />
 
         {/*
-         * Five nav links plus two account buttons fit on one line from 1280px
+         * Six nav links plus two account buttons fit on one line from 1280px
          * up, so the nav appears at xl and the hamburger covers everything
          * narrower. Everything is nowrap: a wrapped label is what made the
          * bar look ragged.

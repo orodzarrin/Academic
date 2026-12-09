@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { Logo } from '@/components/logo'
+import { GUIDES } from '@/data/guides'
 import { DATA_UPDATED_AT, IS_DEMO_DATA } from '@/lib/jobs'
 import { ACADEMIC_ROLES } from '@/lib/taxonomy'
 
@@ -27,11 +28,18 @@ export function SiteFooter() {
       title: 'Browse by City',
       links: [{ href: '/cities', label: 'All cities' }],
     },
+    {
+      title: 'Guides',
+      links: [
+        { href: '/guides', label: 'All guides' },
+        ...GUIDES.map((guide) => ({ href: `/guides/${guide.slug}`, label: guide.title })),
+      ],
+    },
   ]
 
   return (
     <footer className="bg-primary text-primary-foreground">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-5 lg:px-8">
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-6 lg:px-8">
         <div className="lg:col-span-2">
           <Logo inverted />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-primary-foreground/80">
