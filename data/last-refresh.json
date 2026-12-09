@@ -1,18 +1,17 @@
 {
- "refreshedAt": "2026-12-08T06:23:18.131Z",
- "refreshedAtSydney": "8 Dec 2026, 5:23 pm",
- "checked": 92,
+ "refreshedAt": "2026-12-09T04:02:22.315Z",
+ "refreshedAtSydney": "9 Dec 2026, 3:02 pm",
+ "checked": 91,
  "kept": 91,
- "prunedCount": 1,
- "pruned": [
-  {
-   "id": "direct-rwth-railway-superstructure-v657",
-   "file": "data/academic-positions.json",
-   "reason": "posting gone (HTTP 404)",
-   "applyUrl": "https://www.rwth-aachen.de/cms/root/wir/karriere/rwth-jobportal/~kbag/details/?file=V000011657"
-  }
- ],
+ "prunedCount": 0,
+ "pruned": [],
  "needsCheck": [
+  {
+   "id": "phd-abd4da56",
+   "file": "data/jobs.json",
+   "reason": "timeout",
+   "applyUrl": "https://sustrucsy.civmin.utoronto.ca/join-us/"
+  },
   {
    "id": "phd-18c6a8ac",
    "file": "data/jobs.json",
@@ -60,6 +59,12 @@
    "file": "data/jobs.json",
    "reason": "HTTP 403 — page could not be reached",
    "applyUrl": "https://cee.engin.umich.edu/graduate-studies/admissions-information/"
+  },
+  {
+   "id": "direct-utoronto-timber-fab-phd",
+   "file": "data/phd-scholarships-direct.json",
+   "reason": "timeout",
+   "applyUrl": "https://sustrucsy.civmin.utoronto.ca/open-positions/"
   }
  ]
 }
