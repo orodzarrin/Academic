@@ -1,11 +1,23 @@
 {
- "refreshedAt": "2026-12-10T08:07:25.649Z",
- "refreshedAtSydney": "10 Dec 2026, 7:07 pm",
+ "refreshedAt": "2026-12-11T09:37:00.304Z",
+ "refreshedAtSydney": "11 Dec 2026, 8:37 pm",
  "checked": 91,
- "kept": 91,
- "prunedCount": 0,
- "pruned": [],
+ "kept": 90,
+ "prunedCount": 1,
+ "pruned": [
+  {
+   "id": "direct-polimi-research-contract-dabc5",
+   "file": "data/academic-positions.json",
+   "reason": "closing date 2026-12-10 passed"
+  }
+ ],
  "needsCheck": [
+  {
+   "id": "phd-abd4da56",
+   "file": "data/jobs.json",
+   "reason": "timeout",
+   "applyUrl": "https://sustrucsy.civmin.utoronto.ca/join-us/"
+  },
   {
    "id": "phd-18c6a8ac",
    "file": "data/jobs.json",
@@ -49,10 +61,22 @@
    "applyUrl": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/civil-and-environmental-engineering"
   },
   {
+   "id": "phd-4c58a3ef",
+   "file": "data/jobs.json",
+   "reason": "HTTP 403 — page could not be reached",
+   "applyUrl": "https://ce.berkeley.edu/grad/admissions/application"
+  },
+  {
    "id": "phd-f49cb14b",
    "file": "data/jobs.json",
    "reason": "HTTP 403 — page could not be reached",
    "applyUrl": "https://cee.engin.umich.edu/graduate-studies/admissions-information/"
+  },
+  {
+   "id": "direct-utoronto-timber-fab-phd",
+   "file": "data/phd-scholarships-direct.json",
+   "reason": "timeout",
+   "applyUrl": "https://sustrucsy.civmin.utoronto.ca/open-positions/"
   }
  ]
 }

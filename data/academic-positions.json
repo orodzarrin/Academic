@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T08:07:25.649Z",
+ "generatedAt": "2026-12-11T09:37:00.304Z",
  "jobs": [
   {
    "applyUrl": "https://faculty-searches.mit.edu/cee/",
@@ -316,39 +316,6 @@
     "structural"
    ],
    "title": "Wiss. Mitarbeiter*in (d/m/w)",
-   "visaSponsorship": false,
-   "workArrangement": "onsite"
-  },
-  {
-   "applyUrl": "https://www.polimi.it/en/faculty-and-researchers/calls-and-competitions/research-contract",
-   "city": "milan",
-   "closingDate": "2026-12-10",
-   "country": "Italy",
-   "description": "One research contract in Geomatics at Politecnico di Milano (Department of Architecture, Built Environment and Construction Engineering), procedure 2026_CDR_DABC_5. The deadline is 12:00 Italian time on 10 Dec 2026. The current URL is the generic research-contract list page, which does list this call at the top, but it is not the individual posting page.",
-   "employmentType": "contract",
-   "featured": false,
-   "id": "direct-polimi-research-contract-dabc5",
-   "location": "Milan, Italy",
-   "organisation": "Politecnico di Milano",
-   "postedAt": "2026-11-10",
-   "requirements": [
-    "Public selection for 1 research contract under Art. 22, Law 240/2010; Group of Academic Disciplines 08/CEAR-04 (Geomatics)",
-    "Procedure code 2026_CDR_DABC_5, D.D. No. 19607 of 09/11/2026, published on the Official Register 10/11/2026"
-   ],
-   "responsibilities": [],
-   "roleSlug": "postdoctoral-research-fellow",
-   "salaryPeriod": "year",
-   "sector": "academic",
-   "slug": "research-contract-geomatics-politecnico-milano-dabc5",
-   "source": "direct",
-   "summary": "One research contract under Article 22 of Law 240/2010 in the Department of Architecture, Built Environment and Construction Engineering, group of academic disciplines 08/CEAR-04 (Geomatics), procedure code 2026_CDR_DABC_5, published on the University Official Register on 10 November 2026.",
-   "tags": [
-    "geomatics",
-    "surveying",
-    "remote-sensing",
-    "infrastructure"
-   ],
-   "title": "Research Contract in Geomatics (2026_CDR_DABC_5)",
    "visaSponsorship": false,
    "workArrangement": "onsite"
   }
