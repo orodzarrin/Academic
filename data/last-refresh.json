@@ -1,22 +1,16 @@
 {
- "refreshedAt": "2026-12-11T09:37:00.304Z",
- "refreshedAtSydney": "11 Dec 2026, 8:37 pm",
- "checked": 91,
+ "refreshedAt": "2026-12-12T10:02:27.693Z",
+ "refreshedAtSydney": "12 Dec 2026, 9:02 pm",
+ "checked": 90,
  "kept": 90,
- "prunedCount": 1,
- "pruned": [
-  {
-   "id": "direct-polimi-research-contract-dabc5",
-   "file": "data/academic-positions.json",
-   "reason": "closing date 2026-12-10 passed"
-  }
- ],
+ "prunedCount": 0,
+ "pruned": [],
  "needsCheck": [
   {
-   "id": "phd-abd4da56",
+   "id": "phd-eb7dbfda",
    "file": "data/jobs.json",
-   "reason": "timeout",
-   "applyUrl": "https://sustrucsy.civmin.utoronto.ca/join-us/"
+   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: acg.uwa.edu.au:443, timeout: 10000ms)",
+   "applyUrl": "https://acg.uwa.edu.au/careers/"
   },
   {
    "id": "phd-18c6a8ac",
@@ -73,10 +67,16 @@
    "applyUrl": "https://cee.engin.umich.edu/graduate-studies/admissions-information/"
   },
   {
-   "id": "direct-utoronto-timber-fab-phd",
-   "file": "data/phd-scholarships-direct.json",
-   "reason": "timeout",
-   "applyUrl": "https://sustrucsy.civmin.utoronto.ca/open-positions/"
+   "id": "phd-6a8d2a1e",
+   "file": "data/jobs.json",
+   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: cee.illinois.edu:443, timeout: 10000ms)",
+   "applyUrl": "https://cee.illinois.edu/admissions/graduate"
+  },
+  {
+   "id": "direct-mit-cee-assistant",
+   "file": "data/academic-positions.json",
+   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: faculty-searches.mit.edu:443, timeout: 10000ms)",
+   "applyUrl": "https://faculty-searches.mit.edu/cee/"
   }
  ]
 }
