@@ -1,16 +1,16 @@
 {
- "refreshedAt": "2026-12-12T10:02:27.693Z",
- "refreshedAtSydney": "12 Dec 2026, 9:02 pm",
+ "refreshedAt": "2026-12-13T07:53:52.236Z",
+ "refreshedAtSydney": "13 Dec 2026, 6:53 pm",
  "checked": 90,
  "kept": 90,
  "prunedCount": 0,
  "pruned": [],
  "needsCheck": [
   {
-   "id": "phd-eb7dbfda",
+   "id": "phd-abd4da56",
    "file": "data/jobs.json",
-   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: acg.uwa.edu.au:443, timeout: 10000ms)",
-   "applyUrl": "https://acg.uwa.edu.au/careers/"
+   "reason": "timeout",
+   "applyUrl": "https://sustrucsy.civmin.utoronto.ca/join-us/"
   },
   {
    "id": "phd-18c6a8ac",
@@ -67,16 +67,10 @@
    "applyUrl": "https://cee.engin.umich.edu/graduate-studies/admissions-information/"
   },
   {
-   "id": "phd-6a8d2a1e",
-   "file": "data/jobs.json",
-   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: cee.illinois.edu:443, timeout: 10000ms)",
-   "applyUrl": "https://cee.illinois.edu/admissions/graduate"
-  },
-  {
-   "id": "direct-mit-cee-assistant",
-   "file": "data/academic-positions.json",
-   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: faculty-searches.mit.edu:443, timeout: 10000ms)",
-   "applyUrl": "https://faculty-searches.mit.edu/cee/"
+   "id": "direct-utoronto-timber-fab-phd",
+   "file": "data/phd-scholarships-direct.json",
+   "reason": "timeout",
+   "applyUrl": "https://sustrucsy.civmin.utoronto.ca/open-positions/"
   }
  ]
 }
