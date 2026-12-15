@@ -1,39 +1,6 @@
 {
- "generatedAt": "2026-12-14T08:31:58.049Z",
+ "generatedAt": "2026-12-15T14:36:06.549Z",
  "jobs": [
-  {
-   "applyUrl": "https://taubmancollege.umich.edu/academics/architecture/phd-in-architecture/nsf-funded-phd-opportunity-in-intelligent-robotic-3d-concrete-printing/",
-   "city": "ann-arbor",
-   "closingDate": "2026-12-15",
-   "country": "United States",
-   "description": "Taubman College seeks a PhD applicant for an NSF-funded program on intelligent robotic 3D concrete printing under Prof. Mania Aghaei Meibodi, at the intersection of computational design, robotics, data science, AI and advanced manufacturing. The goal is to make large-scale robotic 3D printing of complex, materially efficient building elements more reliable, less wasteful and less dependent on manual trial and error. The student will develop computational and experimental foundations combining geometric modelling, robotic control, sensing, data-driven modelling and full-scale prototyping.",
-   "employmentType": "scholarship",
-   "featured": false,
-   "id": "direct-umich-3d-concrete-phd",
-   "location": "Ann Arbor, MI",
-   "organisation": "University of Michigan",
-   "postedAt": "2026-11-19",
-   "requirements": [
-    "Master's degree (or bachelor's with strong research experience) in Architecture, Civil/Structural Engineering, Mechanical Engineering, Robotics, Computer Science, Construction Engineering or related field",
-    "Formal application to the PhD in Architecture by 15 Dec 2026; first line of research statement must read 'I am interested in working on the NSF-funded research in intelligent robotic 3D printing'; list Prof. Mania Aghaei Meibodi as relevant faculty"
-   ],
-   "responsibilities": [],
-   "roleSlug": "phd-scholarship",
-   "salaryPeriod": "scholarship",
-   "sector": "academic",
-   "slug": "nsf-funded-phd-intelligent-robotic-3d-concrete-printing-michigan-p1",
-   "source": "direct",
-   "summary": "University of Michigan Taubman College seeks a PhD applicant for an NSF-funded program on intelligent robotic 3D concrete printing under Professor Mania Aghaei Meibodi, at the intersection of computational design, robotics, data science, AI and advanced manufacturing. The funded position includes a graduate student research assistantship stipend, tuition and health insurance, worth more than $400,000 in overall support.",
-   "tags": [
-    "concrete",
-    "3d-printing",
-    "robotics",
-    "structural"
-   ],
-   "title": "NSF-Funded Ph.D. Opportunity in Intelligent Robotic 3D Concrete Printing",
-   "visaSponsorship": false,
-   "workArrangement": "onsite"
-  },
   {
    "applyUrl": "https://sustrucsy.civmin.utoronto.ca/open-positions/",
    "city": "toronto",

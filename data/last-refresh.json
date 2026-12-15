@@ -1,17 +1,72 @@
 {
- "refreshedAt": "2026-12-14T08:31:58.049Z",
- "refreshedAtSydney": "14 Dec 2026, 7:31 pm",
+ "refreshedAt": "2026-12-15T14:36:06.549Z",
+ "refreshedAtSydney": "16 Dec 2026, 1:36 am",
  "checked": 90,
- "kept": 90,
- "prunedCount": 0,
- "pruned": [],
- "needsCheck": [
+ "kept": 78,
+ "prunedCount": 12,
+ "pruned": [
   {
-   "id": "phd-abd4da56",
+   "id": "phd-374d69fc",
    "file": "data/jobs.json",
-   "reason": "timeout",
-   "applyUrl": "https://sustrucsy.civmin.utoronto.ca/join-us/"
+   "reason": "closing date 2026-12-15 passed"
   },
+  {
+   "id": "phd-df6c23cc",
+   "file": "data/jobs.json",
+   "reason": "closing date 2026-12-15 passed"
+  },
+  {
+   "id": "phd-5b5ef756",
+   "file": "data/jobs.json",
+   "reason": "closing date 2026-12-15 passed"
+  },
+  {
+   "id": "phd-0ee2126a",
+   "file": "data/jobs.json",
+   "reason": "closing date 2026-12-15 passed"
+  },
+  {
+   "id": "phd-a986dcb6",
+   "file": "data/jobs.json",
+   "reason": "closing date 2026-12-15 passed"
+  },
+  {
+   "id": "phd-4c58a3ef",
+   "file": "data/jobs.json",
+   "reason": "closing date 2026-12-15 passed"
+  },
+  {
+   "id": "phd-0a0549c6",
+   "file": "data/jobs.json",
+   "reason": "closing date 2026-12-15 passed"
+  },
+  {
+   "id": "phd-f49cb14b",
+   "file": "data/jobs.json",
+   "reason": "closing date 2026-12-15 passed"
+  },
+  {
+   "id": "direct-umich-3d-concrete-phd",
+   "file": "data/phd-scholarships-direct.json",
+   "reason": "closing date 2026-12-15 passed"
+  },
+  {
+   "id": "direct-waterloo-geotech-tenure",
+   "file": "data/academic-positions.json",
+   "reason": "closing date 2026-12-15 passed"
+  },
+  {
+   "id": "direct-waterloo-geotech-teaching",
+   "file": "data/academic-positions.json",
+   "reason": "closing date 2026-12-15 passed"
+  },
+  {
+   "id": "direct-alberta-transport",
+   "file": "data/academic-positions.json",
+   "reason": "closing date 2026-12-14 passed"
+  }
+ ],
+ "needsCheck": [
   {
    "id": "phd-18c6a8ac",
    "file": "data/jobs.json",
@@ -43,34 +98,16 @@
    "applyUrl": "https://www.southampton.ac.uk/study/postgraduate-research/projects/ai-driven-durability-design-of-sustainable-concrete-for-marine"
   },
   {
-   "id": "phd-5b5ef756",
-   "file": "data/jobs.json",
-   "reason": "HTTP 403 — page could not be reached",
-   "applyUrl": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply"
-  },
-  {
    "id": "phd-f5f95aa4",
    "file": "data/jobs.json",
    "reason": "HTTP 403 — page could not be reached",
    "applyUrl": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/civil-and-environmental-engineering"
   },
   {
-   "id": "phd-4c58a3ef",
-   "file": "data/jobs.json",
-   "reason": "HTTP 403 — page could not be reached",
-   "applyUrl": "https://ce.berkeley.edu/grad/admissions/application"
-  },
-  {
-   "id": "phd-f49cb14b",
-   "file": "data/jobs.json",
-   "reason": "HTTP 403 — page could not be reached",
-   "applyUrl": "https://cee.engin.umich.edu/graduate-studies/admissions-information/"
-  },
-  {
-   "id": "direct-utoronto-timber-fab-phd",
-   "file": "data/phd-scholarships-direct.json",
-   "reason": "timeout",
-   "applyUrl": "https://sustrucsy.civmin.utoronto.ca/open-positions/"
+   "id": "direct-mit-cee-assistant",
+   "file": "data/academic-positions.json",
+   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: faculty-searches.mit.edu:443, timeout: 10000ms)",
+   "applyUrl": "https://faculty-searches.mit.edu/cee/"
   }
  ]
 }
