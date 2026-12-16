@@ -1,71 +1,10 @@
 {
- "refreshedAt": "2026-12-15T14:36:06.549Z",
- "refreshedAtSydney": "16 Dec 2026, 1:36 am",
- "checked": 90,
+ "refreshedAt": "2026-12-16T08:53:56.998Z",
+ "refreshedAtSydney": "16 Dec 2026, 7:53 pm",
+ "checked": 78,
  "kept": 78,
- "prunedCount": 12,
- "pruned": [
-  {
-   "id": "phd-374d69fc",
-   "file": "data/jobs.json",
-   "reason": "closing date 2026-12-15 passed"
-  },
-  {
-   "id": "phd-df6c23cc",
-   "file": "data/jobs.json",
-   "reason": "closing date 2026-12-15 passed"
-  },
-  {
-   "id": "phd-5b5ef756",
-   "file": "data/jobs.json",
-   "reason": "closing date 2026-12-15 passed"
-  },
-  {
-   "id": "phd-0ee2126a",
-   "file": "data/jobs.json",
-   "reason": "closing date 2026-12-15 passed"
-  },
-  {
-   "id": "phd-a986dcb6",
-   "file": "data/jobs.json",
-   "reason": "closing date 2026-12-15 passed"
-  },
-  {
-   "id": "phd-4c58a3ef",
-   "file": "data/jobs.json",
-   "reason": "closing date 2026-12-15 passed"
-  },
-  {
-   "id": "phd-0a0549c6",
-   "file": "data/jobs.json",
-   "reason": "closing date 2026-12-15 passed"
-  },
-  {
-   "id": "phd-f49cb14b",
-   "file": "data/jobs.json",
-   "reason": "closing date 2026-12-15 passed"
-  },
-  {
-   "id": "direct-umich-3d-concrete-phd",
-   "file": "data/phd-scholarships-direct.json",
-   "reason": "closing date 2026-12-15 passed"
-  },
-  {
-   "id": "direct-waterloo-geotech-tenure",
-   "file": "data/academic-positions.json",
-   "reason": "closing date 2026-12-15 passed"
-  },
-  {
-   "id": "direct-waterloo-geotech-teaching",
-   "file": "data/academic-positions.json",
-   "reason": "closing date 2026-12-15 passed"
-  },
-  {
-   "id": "direct-alberta-transport",
-   "file": "data/academic-positions.json",
-   "reason": "closing date 2026-12-14 passed"
-  }
- ],
+ "prunedCount": 0,
+ "pruned": [],
  "needsCheck": [
   {
    "id": "phd-18c6a8ac",
@@ -102,12 +41,6 @@
    "file": "data/jobs.json",
    "reason": "HTTP 403 — page could not be reached",
    "applyUrl": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/civil-and-environmental-engineering"
-  },
-  {
-   "id": "direct-mit-cee-assistant",
-   "file": "data/academic-positions.json",
-   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: faculty-searches.mit.edu:443, timeout: 10000ms)",
-   "applyUrl": "https://faculty-searches.mit.edu/cee/"
   }
  ]
 }
