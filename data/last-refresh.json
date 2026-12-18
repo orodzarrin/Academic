@@ -1,6 +1,6 @@
 {
- "refreshedAt": "2026-12-17T22:41:27.010Z",
- "refreshedAtSydney": "18 Dec 2026, 9:41 am",
+ "refreshedAt": "2026-12-18T22:39:46.592Z",
+ "refreshedAtSydney": "19 Dec 2026, 9:39 am",
  "checked": 78,
  "kept": 78,
  "prunedCount": 0,
@@ -41,6 +41,12 @@
    "file": "data/jobs.json",
    "reason": "HTTP 403 — page could not be reached",
    "applyUrl": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/civil-and-environmental-engineering"
+  },
+  {
+   "id": "direct-mit-cee-assistant",
+   "file": "data/academic-positions.json",
+   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: faculty-searches.mit.edu:443, timeout: 10000ms)",
+   "applyUrl": "https://faculty-searches.mit.edu/cee/"
   }
  ]
 }
