@@ -1,6 +1,6 @@
 {
- "refreshedAt": "2026-12-19T21:55:38.270Z",
- "refreshedAtSydney": "20 Dec 2026, 8:55 am",
+ "refreshedAt": "2026-12-20T22:10:44.076Z",
+ "refreshedAtSydney": "21 Dec 2026, 9:10 am",
  "checked": 78,
  "kept": 78,
  "prunedCount": 0,
@@ -29,6 +29,12 @@
    "file": "data/jobs.json",
    "reason": "HTTP 403 — page could not be reached",
    "applyUrl": "https://www.ucl.ac.uk/study/sites/study/files/2026-10/UELA27-28%20Project%20catalogue%20%28Collab%20projects%20only%29.pdf"
+  },
+  {
+   "id": "phd-3ddec1bb",
+   "file": "data/jobs.json",
+   "reason": "Error: getaddrinfo EAI_AGAIN www.gla.ac.uk",
+   "applyUrl": "https://www.gla.ac.uk/schools/engineering/phdopportunities/developmentofamicromechanics-basedconstitutivetheoryforgranularmaterialsfrommicrotomacro/"
   },
   {
    "id": "phd-2af0f83c",
