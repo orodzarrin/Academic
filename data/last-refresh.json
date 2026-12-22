@@ -1,23 +1,11 @@
 {
- "refreshedAt": "2026-12-22T01:13:34.650Z",
- "refreshedAtSydney": "22 Dec 2026, 12:13 pm",
- "checked": 78,
+ "refreshedAt": "2026-12-22T23:43:11.376Z",
+ "refreshedAtSydney": "23 Dec 2026, 10:43 am",
+ "checked": 77,
  "kept": 77,
- "prunedCount": 1,
- "pruned": [
-  {
-   "id": "phd-f5f95aa4",
-   "file": "data/jobs.json",
-   "reason": "closing date 2026-12-21 passed"
-  }
- ],
+ "prunedCount": 0,
+ "pruned": [],
  "needsCheck": [
-  {
-   "id": "phd-eb7dbfda",
-   "file": "data/jobs.json",
-   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: acg.uwa.edu.au:443, timeout: 10000ms)",
-   "applyUrl": "https://acg.uwa.edu.au/careers/"
-  },
   {
    "id": "phd-18c6a8ac",
    "file": "data/jobs.json",
@@ -49,15 +37,9 @@
    "applyUrl": "https://www.southampton.ac.uk/study/postgraduate-research/projects/ai-driven-durability-design-of-sustainable-concrete-for-marine"
   },
   {
-   "id": "phd-6a8d2a1e",
-   "file": "data/jobs.json",
-   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: cee.illinois.edu:443, timeout: 10000ms)",
-   "applyUrl": "https://cee.illinois.edu/admissions/graduate"
-  },
-  {
    "id": "direct-mit-cee-assistant",
    "file": "data/academic-positions.json",
-   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: faculty-searches.mit.edu:443, timeout: 10000ms)",
+   "reason": "HTTP 403 — page could not be reached",
    "applyUrl": "https://faculty-searches.mit.edu/cee/"
   }
  ]
