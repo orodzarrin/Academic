@@ -1,11 +1,23 @@
 {
- "refreshedAt": "2026-12-20T22:10:44.076Z",
- "refreshedAtSydney": "21 Dec 2026, 9:10 am",
+ "refreshedAt": "2026-12-22T01:13:34.650Z",
+ "refreshedAtSydney": "22 Dec 2026, 12:13 pm",
  "checked": 78,
- "kept": 78,
- "prunedCount": 0,
- "pruned": [],
+ "kept": 77,
+ "prunedCount": 1,
+ "pruned": [
+  {
+   "id": "phd-f5f95aa4",
+   "file": "data/jobs.json",
+   "reason": "closing date 2026-12-21 passed"
+  }
+ ],
  "needsCheck": [
+  {
+   "id": "phd-eb7dbfda",
+   "file": "data/jobs.json",
+   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: acg.uwa.edu.au:443, timeout: 10000ms)",
+   "applyUrl": "https://acg.uwa.edu.au/careers/"
+  },
   {
    "id": "phd-18c6a8ac",
    "file": "data/jobs.json",
@@ -31,22 +43,16 @@
    "applyUrl": "https://www.ucl.ac.uk/study/sites/study/files/2026-10/UELA27-28%20Project%20catalogue%20%28Collab%20projects%20only%29.pdf"
   },
   {
-   "id": "phd-3ddec1bb",
-   "file": "data/jobs.json",
-   "reason": "Error: getaddrinfo EAI_AGAIN www.gla.ac.uk",
-   "applyUrl": "https://www.gla.ac.uk/schools/engineering/phdopportunities/developmentofamicromechanics-basedconstitutivetheoryforgranularmaterialsfrommicrotomacro/"
-  },
-  {
    "id": "phd-2af0f83c",
    "file": "data/jobs.json",
    "reason": "HTTP 403 — page could not be reached",
    "applyUrl": "https://www.southampton.ac.uk/study/postgraduate-research/projects/ai-driven-durability-design-of-sustainable-concrete-for-marine"
   },
   {
-   "id": "phd-f5f95aa4",
+   "id": "phd-6a8d2a1e",
    "file": "data/jobs.json",
-   "reason": "HTTP 403 — page could not be reached",
-   "applyUrl": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/civil-and-environmental-engineering"
+   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: cee.illinois.edu:443, timeout: 10000ms)",
+   "applyUrl": "https://cee.illinois.edu/admissions/graduate"
   },
   {
    "id": "direct-mit-cee-assistant",

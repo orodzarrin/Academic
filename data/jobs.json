@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:10:44.076Z",
+ "generatedAt": "2026-12-22T01:13:34.650Z",
  "jobs": [
   {
    "applyUrl": "http://structuraldynamics.curtin.edu.au/about/opportunities/",
@@ -1742,40 +1742,6 @@
     "structures"
    ],
    "title": "PhD Graduate Research Assistant — Robotics and Intelligent Construction Automation (RICAL)",
-   "visaSponsorship": false,
-   "workArrangement": "onsite"
-  },
-  {
-   "applyUrl": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/civil-and-environmental-engineering",
-   "city": "princeton",
-   "closingDate": "2026-12-21",
-   "country": "United States",
-   "department": "Department of Civil and Environmental Engineering",
-   "description": "PhD in Princeton Civil and Environmental Engineering with a Mechanics, Materials, and Structures track (also Sustainable, Resilient Cities and Infrastructure Systems). The PhD is 5 years, and every admitted PhD student is given financial support as a first-year fellowship, with consideration for the Wu and Upton Fellowships. The application deadline is 21 December at 11:59 p.m. EST for enrolment beginning fall 2027. This is a general programme page, matching the general inventory title.",
-   "employmentType": "scholarship",
-   "featured": false,
-   "id": "phd-f5f95aa4",
-   "location": "Princeton, United States",
-   "organisation": "Princeton University",
-   "postedAt": "2026-11-19",
-   "requirements": [
-    "Select an area of research interest (Mechanics, Materials, and Structures, or Sustainable, Resilient Cities and Infrastructure Systems) and up to 3 faculty members when applying",
-    "Application fee USD 90; GRE General Test optional/not required"
-   ],
-   "responsibilities": [],
-   "roleSlug": "phd-scholarship",
-   "salaryPeriod": "scholarship",
-   "sector": "academic",
-   "slug": "phd-in-civil-and-environmental-engineering-mechanics-materials-and-str-princeton-university-f5f95aa4",
-   "source": "direct",
-   "summary": "PhD in Civil and Environmental Engineering with a Mechanics, Materials, and Structures track (also Sustainable, Resilient Cities and Infrastructure Systems); every admitted PhD student receives financial support as a first-year fellowship, continuing as a teaching or research assistantship, plus a stipend and summer research support.",
-   "tags": [
-    "infrastructure",
-    "materials",
-    "seismic",
-    "structures"
-   ],
-   "title": "PhD in Civil and Environmental Engineering — Mechanics, Materials, and Structures",
    "visaSponsorship": false,
    "workArrangement": "onsite"
   },
