@@ -1,6 +1,6 @@
 {
- "refreshedAt": "2026-12-25T23:21:06.880Z",
- "refreshedAtSydney": "26 Dec 2026, 10:21 am",
+ "refreshedAt": "2026-12-26T22:38:57.996Z",
+ "refreshedAtSydney": "27 Dec 2026, 9:38 am",
  "checked": 77,
  "kept": 77,
  "prunedCount": 0,
@@ -39,7 +39,7 @@
   {
    "id": "direct-mit-cee-assistant",
    "file": "data/academic-positions.json",
-   "reason": "HTTP 403 — page could not be reached",
+   "reason": "ConnectTimeoutError: Connect Timeout Error (attempted address: faculty-searches.mit.edu:443, timeout: 10000ms)",
    "applyUrl": "https://faculty-searches.mit.edu/cee/"
   }
  ]
