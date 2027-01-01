@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T00:22:06.986Z",
+ "generatedAt": "2027-01-01T00:05:03.249Z",
  "jobs": [
   {
    "applyUrl": "http://structuraldynamics.curtin.edu.au/about/opportunities/",
@@ -105,44 +105,6 @@
     "structures"
    ],
    "title": "PhD Scholarship in Damage Tolerant Hybrid Composite Materials for Applications in Critical Aerospace Structures",
-   "visaSponsorship": false,
-   "workArrangement": "onsite"
-  },
-  {
-   "applyUrl": "https://www.rmit.edu.au/scholarships/research/phd-scholarship-in-structures-and-materials-defect-analysis-fatigue-life-prediction",
-   "city": "melbourne",
-   "closingDate": "2026-12-31",
-   "country": "Australia",
-   "description": "One scholarship deploying artificial intelligence and deep learning to evaluate structural integrity and predict fatigue life of additively manufactured aerospace metal alloys. The project will develop a fatigue damage model incorporating detailed defect characteristics using machine learning and multiscale modelling, with high-resolution X-ray CT used to observe and quantify dynamic defect changes in AM Ni-based alloys during fatigue testing.",
-   "employmentType": "scholarship",
-   "featured": false,
-   "id": "phd-rmit-defect",
-   "location": "Melbourne, VIC",
-   "organisation": "RMIT University",
-   "postedAt": "2026-11-06",
-   "requirements": [
-    "Master by Research, or Master by Coursework with significant research component at high distinction, or Bachelor Honours first class, in Engineering (Aerospace, Mechanical, Materials, Manufacturing) or Science (Physics, Chemistry) or another suitable field",
-    "Knowledge/background in solid mechanics, material engineering or finite element analysis desirable",
-    "Apply by email to Prof. Raj Das with cover letter, thesis evidence, transcripts and CV"
-   ],
-   "responsibilities": [],
-   "roleSlug": "phd-scholarship",
-   "salaryCurrency": "AUD",
-   "salaryMax": 33826,
-   "salaryMin": 33826,
-   "salaryPeriod": "scholarship",
-   "sector": "academic",
-   "slug": "phd-scholarship-in-structures-and-materials-defect-analysis-and-fatigue-life-prediction-in-additively-manufactured-alloys-using-machine-learning-rmit-university",
-   "source": "direct",
-   "state": "VIC",
-   "summary": "This project will deploy artificial intelligence and deep learning to evaluate structural integrity and predict fatigue life of additively manufactured aerospace metal alloys, developing a fatigue damage model that incorporates defect characteristics using machine learning and multiscale modelling.",
-   "tags": [
-    "structures",
-    "construction materials",
-    "fatigue",
-    "infrastructure"
-   ],
-   "title": "PhD scholarship in 'Structures and Materials': Defect Analysis and Fatigue Life Prediction in Additively Manufactured Alloys using Machine Learning",
    "visaSponsorship": false,
    "workArrangement": "onsite"
   },
