@@ -1,14 +1,14 @@
 {
- "refreshedAt": "2027-01-01T00:05:03.249Z",
- "refreshedAtSydney": "1 Jan 2027, 11:05 am",
- "checked": 77,
- "kept": 76,
+ "refreshedAt": "2027-01-02T00:30:48.732Z",
+ "refreshedAtSydney": "2 Jan 2027, 11:30 am",
+ "checked": 76,
+ "kept": 75,
  "prunedCount": 1,
  "pruned": [
   {
-   "id": "phd-rmit-defect",
-   "file": "data/jobs.json",
-   "reason": "closing date 2026-12-31 passed"
+   "id": "direct-mcgill-wastewater-phd",
+   "file": "data/phd-scholarships-direct.json",
+   "reason": "closing date 2027-01-01 passed"
   }
  ],
  "needsCheck": [

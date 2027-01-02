@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:05:03.249Z",
+ "generatedAt": "2027-01-02T00:30:48.732Z",
  "jobs": [
   {
    "applyUrl": "https://sustrucsy.civmin.utoronto.ca/open-positions/",
@@ -95,39 +95,6 @@
     "risk"
    ],
    "title": "Bayesian System Reliability Analysis of Engineering Systems",
-   "visaSponsorship": false,
-   "workArrangement": "onsite"
-  },
-  {
-   "applyUrl": "https://www.mcgill.ca/civil/dominic-frigon",
-   "city": "montreal",
-   "closingDate": "2027-01-01",
-   "country": "Canada",
-   "description": "A funded MSc or PhD position in the Frigon Lab at McGill, part of a new NSERC Alliance Advantage project investigating greenhouse gas emissions from wastewater treatment plants. The project combines activated sludge process modelling, greenhouse gas (CH4 and N2O) emissions prediction, metagenomics and bioinformatics, and the student will also join the NSERC CREATE program GEEMA. Start as soon as possible, no later than Fall 2027.",
-   "employmentType": "scholarship",
-   "featured": false,
-   "id": "direct-mcgill-wastewater-phd",
-   "location": "Montreal, QC",
-   "organisation": "McGill University",
-   "postedAt": "2026-11-19",
-   "requirements": [
-    "Background in environmental, civil, water or chemical engineering, bioresource engineering, biotechnology, systems biology or related fields",
-    "Contact Prof. Frigon immediately (dominic.frigon@mcgill.ca); academic application to the department due 1 January 2027"
-   ],
-   "responsibilities": [],
-   "roleSlug": "phd-scholarship",
-   "salaryPeriod": "scholarship",
-   "sector": "academic",
-   "slug": "graduate-student-position-wastewater-process-modeling-mcgill-p1",
-   "source": "direct",
-   "summary": "McGill University Frigon Lab offers a funded MSc or PhD position starting September 2027 (no later than Fall 2027) on an NSERC Alliance Advantage project investigating greenhouse gas emissions from wastewater treatment plants, combining activated sludge modelling, methane and nitrous oxide prediction, metagenomics and bioinformatics. Academic application to the department is due January 1, 2027.",
-   "tags": [
-    "water",
-    "wastewater",
-    "environmental",
-    "genomics"
-   ],
-   "title": "Graduate Student Position (PhD or MSc) – Wastewater Process Modeling, Genomics and Bioinformatics",
    "visaSponsorship": false,
    "workArrangement": "onsite"
   },
